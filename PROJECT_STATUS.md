@@ -64,7 +64,10 @@ Launch readiness         [----------] 0%
 
 ## Last commit
 
-Phase -1 local commit created at end of this interaction (see CHANGELOG). Push blocked until Steve connects GitHub remote.
+- **Hash:** `c1a34d134c53e3e9ae1cafe17300182b0f85fa61`
+- **Branch:** `master` (local; rename to `main` optional when connecting GitHub)
+- **Message:** Establish Phase -1 governance and H-drive-only project control.
+- **Push:** Blocked — no GitHub remote connected yet (Steve action required).
 
 ## Last deploy
 
@@ -73,7 +76,6 @@ Not applicable — Netlify not connected; no application site exists yet.
 ## Git notes
 
 - Local repository initialized at `H:\citizens\.git` only.
-- Default branch: `main`
 - Host git config had `status.showUntrackedFiles=no`; Burt stages explicitly with `git add -A` for this project.
 
 ## Next action
@@ -100,5 +102,6 @@ Populate Markdown blueprints across `docs/01`–`docs/19`, research indexes, spr
 - [x] Git init under `H:\citizens` only
 - [ ] GitHub remote connected (Steve)
 - [x] Avoid all site implementation
+- [x] Local commit created (`c1a34d1`)
 - [ ] Push when remote available
 - [x] Report Steve account-level actions required
