@@ -1,7 +1,7 @@
 {
   "documentationGate": "CLOSED",
   "implementationAuthorized": false,
-  "updatedAt": "2026-07-27T16:08:00-05:00",
+  "updatedAt": "2026-07-27T17:30:00-05:00",
   "documents": [
     {
       "id": "DOC-ROOT-001",
@@ -83,7 +83,7 @@
       "id": "DOC-ROOT-006",
       "path": "PHASE_ROADMAP.md",
       "domain": "root",
-      "purpose": "Phase −1–14 roadmap and slice map",
+      "purpose": "Phase \u22121\u201314 roadmap and slice map",
       "requiredBeforeCode": true,
       "status": "in_progress",
       "dependencies": [
@@ -128,7 +128,7 @@
       "id": "DOC-ROOT-009",
       "path": "DECISION_REGISTER.md",
       "domain": "root",
-      "purpose": "ADR-001–024 tracker",
+      "purpose": "ADR-001\u2013024 tracker",
       "requiredBeforeCode": true,
       "status": "in_progress",
       "dependencies": [
@@ -1377,7 +1377,7 @@
       "requiredBeforeCode": true,
       "status": "in_progress",
       "dependencies": [
-        "Pledge≠petition"
+        "Pledge\u2260petition"
       ],
       "legalReviewRequired": true,
       "steveDecisionRequired": true,
@@ -2553,7 +2553,7 @@
       "requiredBeforeCode": true,
       "status": "planned",
       "dependencies": [
-        "Phase 5–6/7"
+        "Phase 5\u20136/7"
       ],
       "legalReviewRequired": true,
       "steveDecisionRequired": true,
@@ -2628,7 +2628,7 @@
       "requiredBeforeCode": true,
       "status": "planned",
       "dependencies": [
-        "Phase 12–13"
+        "Phase 12\u201313"
       ],
       "legalReviewRequired": true,
       "steveDecisionRequired": true,
@@ -3004,11 +3004,11 @@
       "id": "DOC-RPT-001",
       "path": "reports/PHASE_NEGATIVE_1_COMPLETION_REPORT.md",
       "domain": "reports",
-      "purpose": "Phase −1 completion",
+      "purpose": "Phase \u22121 completion",
       "requiredBeforeCode": false,
       "status": "accepted",
       "dependencies": [
-        "Phase −1"
+        "Phase \u22121"
       ],
       "legalReviewRequired": false,
       "steveDecisionRequired": false,
@@ -3019,11 +3019,11 @@
       "id": "DOC-RPT-002",
       "path": "reports/PHASE_NEGATIVE_1_GOVERNANCE_VALIDATION.md",
       "domain": "reports",
-      "purpose": "Phase −1 governance validation",
+      "purpose": "Phase \u22121 governance validation",
       "requiredBeforeCode": false,
       "status": "accepted",
       "dependencies": [
-        "Phase −1"
+        "Phase \u22121"
       ],
       "legalReviewRequired": false,
       "steveDecisionRequired": false,
@@ -3034,11 +3034,11 @@
       "id": "DOC-RPT-003",
       "path": "reports/PHASE_NEGATIVE_1_H_DRIVE_COMPLIANCE.md",
       "domain": "reports",
-      "purpose": "Phase −1 H-drive compliance",
+      "purpose": "Phase \u22121 H-drive compliance",
       "requiredBeforeCode": false,
       "status": "accepted",
       "dependencies": [
-        "Phase −1"
+        "Phase \u22121"
       ],
       "legalReviewRequired": false,
       "steveDecisionRequired": false,
@@ -3049,11 +3049,11 @@
       "id": "DOC-RPT-004",
       "path": "reports/PHASE_NEGATIVE_1_PREFLIGHT_AUDIT.md",
       "domain": "reports",
-      "purpose": "Phase −1 preflight",
+      "purpose": "Phase \u22121 preflight",
       "requiredBeforeCode": false,
       "status": "accepted",
       "dependencies": [
-        "Phase −1"
+        "Phase \u22121"
       ],
       "legalReviewRequired": false,
       "steveDecisionRequired": false,
@@ -3162,6 +3162,141 @@
       "steveDecisionRequired": false,
       "lastUpdated": "2026-07-27",
       "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-AR-001",
+      "path": "research/arkansas-law/README.md",
+      "domain": "research",
+      "purpose": "Arkansas law research root",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Phase 1B"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "research"
+    },
+    {
+      "id": "DOC-AR-002",
+      "path": "research/arkansas-law/ARKANSAS_INITIATIVE_AND_REFERENDUM_MASTER_FILE.md",
+      "domain": "research",
+      "purpose": "I&R master process file",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Phase 1B"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "research"
+    },
+    {
+      "id": "DOC-AR-003",
+      "path": "research/arkansas-law/ARKANSAS_SIGNATURE_COLLECTION_TIMING_ANALYSIS.md",
+      "domain": "research",
+      "purpose": "Signature timing analysis",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Phase 1B"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "research"
+    },
+    {
+      "id": "DOC-AR-004",
+      "path": "research/arkansas-law/ARKANSAS_SIGNATURE_AND_DISTRIBUTION_REQUIREMENTS.md",
+      "domain": "research",
+      "purpose": "Signature/distribution requirements",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Phase 1B"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "research"
+    },
+    {
+      "id": "DOC-AR-005",
+      "path": "research/arkansas-law/ARKANSAS_CITIZENS_UNITED_RESPONSE_PATHWAYS.md",
+      "domain": "research",
+      "purpose": "CU response pathways",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Phase 1B"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "research"
+    },
+    {
+      "id": "DOC-AR-006",
+      "path": "research/arkansas-law/PLEDGE_VERSUS_LEGAL_PETITION_SIGNATURE.md",
+      "domain": "research",
+      "purpose": "Pledge vs petition signature",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Phase 1B"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "research"
+    },
+    {
+      "id": "DOC-AR-007",
+      "path": "research/citation-ledger/ARKANSAS_BALLOT_LAW_CLAIMS_REGISTER.md",
+      "domain": "research",
+      "purpose": "Arkansas ballot-law claims register",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Phase 1B"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "research"
+    },
+    {
+      "id": "DOC-AR-008",
+      "path": "scripts/validate-phase-1b-arkansas-law.ps1",
+      "domain": "research",
+      "purpose": "Phase 1B validator",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Phase 1B"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "research"
+    },
+    {
+      "id": "DOC-AR-009",
+      "path": "reports/PHASE_1B_COMPLETION_REPORT.md",
+      "domain": "research",
+      "purpose": "Phase 1B completion report",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Phase 1B"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "research"
     }
   ]
 }

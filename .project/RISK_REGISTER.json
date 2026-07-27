@@ -1,7 +1,7 @@
 {
   "documentationGate": "CLOSED",
   "implementationAuthorized": false,
-  "updatedAt": "2026-07-27T16:08:00-05:00",
+  "updatedAt": "2026-07-27T17:30:00-05:00",
   "risks": [
     {
       "id": "RISK-001",
@@ -19,12 +19,12 @@
       "id": "RISK-002",
       "category": "Legal accuracy",
       "description": "Misstating current Arkansas signature rules or windows",
-      "likelihood": "High if rushed",
+      "likelihood": "Medium",
       "impact": "High",
-      "mitigation": "DEP-001/002; primary statutes; no final numbers until verified",
+      "mitigation": "Phase 1B timing/distribution analyses; forbid only-between-elections without authority; no invented totals",
       "owner": "Burt / Ernie",
       "trigger": "Publishing numeric signature requirements",
-      "status": "watch",
+      "status": "mitigating",
       "gateEffect": "Blocks verified status on process pages"
     },
     {
@@ -42,7 +42,7 @@
     {
       "id": "RISK-004",
       "category": "Legal accuracy",
-      "description": "Misidentifying Montana’s proposal or outcome",
+      "description": "Misidentifying Montana\u2019s proposal or outcome",
       "likelihood": "Medium",
       "impact": "High",
       "mitigation": "DEP-004; official measure/history; Phase 1D",
@@ -59,8 +59,8 @@
       "impact": "High",
       "mitigation": "Verification dates on claims; re-check before launch freeze",
       "owner": "Burt / Ernie",
-      "trigger": "Content freeze with stale statute cites",
-      "status": "watch",
+      "trigger": "Content freeze with stale statute cites or handbook fifty-county text as current",
+      "status": "mitigating",
       "gateEffect": "Launch legal gate FAIL"
     },
     {
@@ -213,7 +213,7 @@
       "description": "Presenting a pledge as a legally valid petition signature",
       "likelihood": "Medium",
       "impact": "High",
-      "mitigation": "DEP-013; explicit pledge≠petition labeling on CTA/forms",
+      "mitigation": "DEP-013; explicit pledge\u2260petition labeling on CTA/forms",
       "owner": "Ernie / Burt",
       "trigger": "Pledge success page says signed petition",
       "status": "watch",
@@ -235,7 +235,7 @@
       "id": "RISK-020",
       "category": "Compliance / trust",
       "description": "Accepting or appearing to accept prohibited funding",
-      "likelihood": "Low–Medium",
+      "likelihood": "Low\u2013Medium",
       "impact": "High",
       "mitigation": "Funding principles page; donations scope decision (DEP-018); no implied pay-to-play",
       "owner": "Steve",

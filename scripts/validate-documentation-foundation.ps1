@@ -115,7 +115,11 @@ $active = [string]$queue.activeSlice
 $next = [string]$queue.nextReadySlice
 $completed = @($queue.completedSlices)
 
-if ($completed -contains "CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0") {
+if ($completed -contains "CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0") {
+  if ($next -ne "CITIZENS-PHASE-1C-HAWAII-LEGISLATIVE-CASE-STUDY-1.0") {
+    Fail "After Phase 1B complete, nextReadySlice must be Phase 1C"
+  }
+} elseif ($completed -contains "CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0") {
   if ($next -ne "CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0") {
     Fail "After Phase 1A complete, nextReadySlice must be Phase 1B"
   }

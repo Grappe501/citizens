@@ -1,0 +1,675 @@
+{
+  "sources": [
+    {
+      "sourceId": "AR-SRC-001",
+      "title": "2025-2026 Initiatives and Referenda Handbook (Dec 2025 revision)",
+      "documentType": "SOS administrative handbook PDF",
+      "authorOrAuthority": "Arkansas Secretary of State Cole Jester",
+      "courtOrAgency": "Arkansas SOS",
+      "identifier": "2025-2026 I&R Handbook",
+      "date": "2025-12",
+      "url": "https://www.sos.arkansas.gov/uploads/elections/2025-2026_I_R_Handbook_-_December_2025_(00000005)_Final_copy_12.31_.25_.pdf",
+      "localArchivedPath": "research/arkansas-law/archives/sos-ir-handbook-2025-2026.pdf",
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "deadlines",
+        "signatures",
+        "paid canvassers",
+        "AG process",
+        "litigation notes"
+      ],
+      "keyPropositions": [
+        "2026 cycle signature totals 90704/72563/54422",
+        "AG then SOS file-marked draft before circulation",
+        "litigation ongoing note for 2025 Acts and Act 236"
+      ],
+      "relevantSections": "Fact Sheet; Procedures; Art. 5 §1 reprint; Code reprint",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "retrieved",
+      "notes": "Canonical administrative guide for cycle; still contains fifty-county text — qualify vs League ruling."
+    },
+    {
+      "sourceId": "AR-SRC-002",
+      "title": "Arkansas SOS Initiatives & Referenda web page (archived HTML)",
+      "documentType": "Agency webpage HTML archive",
+      "authorOrAuthority": "Arkansas Secretary of State",
+      "courtOrAgency": "Arkansas SOS",
+      "identifier": "sos.arkansas.gov elections I&R page",
+      "date": "2026-07-27",
+      "url": "https://www.sos.arkansas.gov/elections/initiatives-and-referenda/",
+      "localArchivedPath": "research/arkansas-law/archives/sos-initiatives-referenda-page.html",
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "SOS portal",
+        "handbook link"
+      ],
+      "keyPropositions": [
+        "Official portal for I&R materials"
+      ],
+      "relevantSections": "page body",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "retrieved",
+      "notes": "HTML snapshot; prefer PDF handbook for numbers."
+    },
+    {
+      "sourceId": "AR-SRC-003",
+      "title": "Act 236 of 2023 (HB1419) — enrolled/engrossed PDF",
+      "documentType": "Session law PDF",
+      "authorOrAuthority": "Arkansas General Assembly",
+      "courtOrAgency": "Arkansas Legislature",
+      "identifier": "Act 236 of 2023; HB1419",
+      "date": "2023-03-07",
+      "url": "https://arkleg.state.ar.us/",
+      "localArchivedPath": "research/arkansas-law/archives/act-236-of-2023.pdf",
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "50-county",
+        "cure restriction",
+        "§7-9-126"
+      ],
+      "keyPropositions": [
+        "Adds fifty-county verification requirements",
+        "Bars cure if county/signature requirements unmet after deadline"
+      ],
+      "relevantSections": "§§1–3",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "retrieved",
+      "notes": "Approved 3/7/23."
+    },
+    {
+      "sourceId": "AR-SRC-004",
+      "title": "League of Women Voters v. Jester — Pulaski Circuit memorandum opinion (Feb 12, 2026)",
+      "documentType": "State trial court opinion PDF",
+      "authorOrAuthority": "Pulaski County Circuit Court, 14th Division",
+      "courtOrAgency": "Pulaski Cir. Ct.",
+      "identifier": "60CV-23-1816",
+      "date": "2026-02-12",
+      "url": null,
+      "localArchivedPath": "research/arkansas-law/archives/league-v-jester-ruling-2026-02-12.pdf",
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "Act 236",
+        "15 counties",
+        "injunction"
+      ],
+      "keyPropositions": [
+        "Act 236 conflicts with art. 5 §1",
+        "judgment on pleadings granted",
+        "enjoined enforcement"
+      ],
+      "relevantSections": "Memorandum Opinion and Order",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "retrieved",
+      "notes": "Circuit only; appeal risk. Not SCOTUS."
+    },
+    {
+      "sourceId": "AR-SRC-005",
+      "title": "Cowles v. Thurston — Arkansas Supreme Court opinion PDF",
+      "documentType": "State high court opinion PDF",
+      "authorOrAuthority": "Arkansas Supreme Court (Wood, J.)",
+      "courtOrAgency": "Arkansas Supreme Court",
+      "identifier": "CV-24-455; 695 S.W.3d 60 (Ark. 2024)",
+      "date": "2024-08-22",
+      "url": "https://law.justia.com/cases/arkansas/supreme-court/2024/cv-24-455.html",
+      "localArchivedPath": "research/arkansas-law/archives/cowles-v-thurston-2024.pdf",
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "paid canvassers",
+        "training certification",
+        "facial count"
+      ],
+      "keyPropositions": [
+        "Paid canvasser training certification mandatory",
+        "Volunteer signatures counted; paid not",
+        "Facial threshold failure denies further relief"
+      ],
+      "relevantSections": "Jurisdiction; Analysis",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "retrieved",
+      "notes": "Original action."
+    },
+    {
+      "sourceId": "AR-SRC-006",
+      "title": "Arkansas Constitution article 5, section 1 (Justia)",
+      "documentType": "Constitutional text (unofficial reprint)",
+      "authorOrAuthority": "State of Arkansas / Justia reprint",
+      "courtOrAgency": "n/a",
+      "identifier": "Ark. Const. art. 5, § 1",
+      "date": null,
+      "url": "https://law.justia.com/constitution/arkansas/article-5/section-1/",
+      "localArchivedPath": null,
+      "tier": 2,
+      "primaryOrSecondary": "secondary",
+      "officialOrUnofficial": "unofficial",
+      "topicTags": [
+        "I&R",
+        "10/8/6",
+        "15 counties",
+        "cure"
+      ],
+      "keyPropositions": [
+        "Reserved powers",
+        "percentages",
+        "filing/publication",
+        "county distribution"
+      ],
+      "relevantSections": "full section",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Use official SOS handbook reprint or Arkansas Constitution official publication to verify."
+    },
+    {
+      "sourceId": "AR-SRC-007",
+      "title": "Ark. Const. art. 5 §1 reprint inside SOS handbook",
+      "documentType": "Constitutional reprint in official handbook",
+      "authorOrAuthority": "Arkansas SOS",
+      "courtOrAgency": "Arkansas SOS",
+      "identifier": "Handbook pp. 25–28 approx.",
+      "date": "2025-12",
+      "url": null,
+      "localArchivedPath": "research/arkansas-law/archives/sos-ir-handbook-2025-2026.pdf",
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "constitutional text"
+      ],
+      "keyPropositions": [
+        "Full art. 5 §1 text including cure and unwarranted restrictions"
+      ],
+      "relevantSections": "COMPLETE TEXT OF ARKANSAS CONSTITUTION, ARTICLE 5, SECTION 1",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "retrieved",
+      "notes": "Prefer this local official reprint for Phase 1B."
+    },
+    {
+      "sourceId": "AR-SRC-008",
+      "title": "Arkansas Code Annotated chapter 7-9 (Justia / code portal)",
+      "documentType": "Statutory code compilation",
+      "authorOrAuthority": "Arkansas Code / Justia",
+      "courtOrAgency": "n/a",
+      "identifier": "Ark. Code Ann. §§ 7-9-101 et seq.",
+      "date": null,
+      "url": "https://law.justia.com/codes/arkansas/title-7/chapter-9/",
+      "localArchivedPath": null,
+      "tier": 2,
+      "primaryOrSecondary": "secondary",
+      "officialOrUnofficial": "unofficial",
+      "topicTags": [
+        "statutes",
+        "canvassers",
+        "titles"
+      ],
+      "keyPropositions": [
+        "Statutory scaffolding for I&R"
+      ],
+      "relevantSections": "ch. 7-9",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Confirm against official code / session laws."
+    },
+    {
+      "sourceId": "AR-SRC-009",
+      "title": "Ark. Code Ann. § 7-9-601 (paid canvassers)",
+      "documentType": "Statutory section",
+      "authorOrAuthority": "Arkansas Code",
+      "courtOrAgency": "n/a",
+      "identifier": "§ 7-9-601",
+      "date": null,
+      "url": "https://law.justia.com/codes/arkansas/title-7/chapter-9/subchapter-6/section-7-9-601/",
+      "localArchivedPath": null,
+      "tier": 2,
+      "primaryOrSecondary": "secondary",
+      "officialOrUnofficial": "unofficial",
+      "topicTags": [
+        "paid canvassers"
+      ],
+      "keyPropositions": [
+        "Paid canvasser duties and restrictions"
+      ],
+      "relevantSections": "§ 7-9-601",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Litigation overlays — pending."
+    },
+    {
+      "sourceId": "AR-SRC-010",
+      "title": "Ark. Code Ann. § 7-9-126 (signature count)",
+      "documentType": "Statutory section",
+      "authorOrAuthority": "Arkansas Code",
+      "courtOrAgency": "n/a",
+      "identifier": "§ 7-9-126",
+      "date": null,
+      "url": "https://law.justia.com/codes/arkansas/title-7/chapter-9/subchapter-1/section-7-9-126/",
+      "localArchivedPath": null,
+      "tier": 2,
+      "primaryOrSecondary": "secondary",
+      "officialOrUnofficial": "unofficial",
+      "topicTags": [
+        "facial count",
+        "cull rules",
+        "Act 236"
+      ],
+      "keyPropositions": [
+        "Signature counting and insufficiency rules"
+      ],
+      "relevantSections": "§ 7-9-126",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Includes Act 236 additions subject to injunction."
+    },
+    {
+      "sourceId": "AR-SRC-011",
+      "title": "Ark. Code Ann. § 7-9-107 (ballot titles / AG)",
+      "documentType": "Statutory section",
+      "authorOrAuthority": "Arkansas Code",
+      "courtOrAgency": "n/a",
+      "identifier": "§ 7-9-107",
+      "date": null,
+      "url": "https://law.justia.com/codes/arkansas/title-7/chapter-9/subchapter-1/section-7-9-107/",
+      "localArchivedPath": null,
+      "tier": 2,
+      "primaryOrSecondary": "secondary",
+      "officialOrUnofficial": "unofficial",
+      "topicTags": [
+        "ballot title",
+        "popular name",
+        "AG"
+      ],
+      "keyPropositions": [
+        "Pre-circulation title process"
+      ],
+      "relevantSections": "§ 7-9-107",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "History includes Act 376 perturbations — verify current text."
+    },
+    {
+      "sourceId": "AR-SRC-012",
+      "title": "Ark. Code Ann. § 7-9-111 (filing / paid canvasser statements)",
+      "documentType": "Statutory section",
+      "authorOrAuthority": "Arkansas Code",
+      "courtOrAgency": "n/a",
+      "identifier": "§ 7-9-111",
+      "date": null,
+      "url": "https://law.justia.com/codes/arkansas/title-7/chapter-9/subchapter-1/section-7-9-111/",
+      "localArchivedPath": null,
+      "tier": 2,
+      "primaryOrSecondary": "secondary",
+      "officialOrUnofficial": "unofficial",
+      "topicTags": [
+        "filing",
+        "training certification"
+      ],
+      "keyPropositions": [
+        "Sponsor filing statements including paid canvasser training certification"
+      ],
+      "relevantSections": "§ 7-9-111(f)",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Central to Cowles."
+    },
+    {
+      "sourceId": "AR-SRC-013",
+      "title": "Act 376 of 2019 (historical ballot-title process change)",
+      "documentType": "Session law / engrossed bill PDF",
+      "authorOrAuthority": "Arkansas General Assembly",
+      "courtOrAgency": "Arkansas Legislature",
+      "identifier": "Act 376 of 2019; SB346",
+      "date": "2019",
+      "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F520%2F26620%2FExhibit+C1+-+Act+376+of+2019.pdf",
+      "localArchivedPath": null,
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "Act 376",
+        "historical AG displacement"
+      ],
+      "keyPropositions": [
+        "Altered pre-circulation AG certification model"
+      ],
+      "relevantSections": "amendments to § 7-9-107 etc.",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Historical — not current process alone."
+    },
+    {
+      "sourceId": "AR-SRC-014",
+      "title": "Arkansas Attorney General — Ballot Title Review Process (The Brief)",
+      "documentType": "AG explanatory guidance",
+      "authorOrAuthority": "Arkansas Attorney General",
+      "courtOrAgency": "Arkansas AG",
+      "identifier": "AG news release / The Brief",
+      "date": null,
+      "url": "https://arkansasag.gov/news-release/the-brief-explaining-the-ballot-title-review-process/",
+      "localArchivedPath": null,
+      "tier": 2,
+      "primaryOrSecondary": "secondary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "AG review",
+        "10 business days"
+      ],
+      "keyPropositions": [
+        "Describes current AG certification / substitution / rejection options"
+      ],
+      "relevantSections": "process steps",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Secondary to code; useful for procedure narrative."
+    },
+    {
+      "sourceId": "AR-SRC-015",
+      "title": "May v. Daniels (Ark. 2004)",
+      "documentType": "State high court opinion",
+      "authorOrAuthority": "Arkansas Supreme Court",
+      "courtOrAgency": "Arkansas Supreme Court",
+      "identifier": "359 Ark. 100, 194 S.W.3d 771 (2004)",
+      "date": "2004",
+      "url": "https://case-law.vlex.com/vid/may-v-daniels-no-895694264",
+      "localArchivedPath": null,
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "ballot title",
+        "popular name"
+      ],
+      "keyPropositions": [
+        "Title sufficiency standards",
+        "popular name standards"
+      ],
+      "relevantSections": "ballot title / popular name analysis",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Ballot-title classic."
+    },
+    {
+      "sourceId": "AR-SRC-016",
+      "title": "Finn v. McCuen (Ark. 1990)",
+      "documentType": "State high court opinion",
+      "authorOrAuthority": "Arkansas Supreme Court",
+      "courtOrAgency": "Arkansas Supreme Court",
+      "identifier": "303 Ark. 418, 798 S.W.2d 34 (1990)",
+      "date": "1990",
+      "url": "https://case-law.vlex.com/vid/finn-v-mccuen-no-887634948",
+      "localArchivedPath": null,
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "jurisdiction",
+        "sufficiency"
+      ],
+      "keyPropositions": [
+        "Amendment 7 original jurisdiction scope"
+      ],
+      "relevantSections": "jurisdiction discussion",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Later treatment needs follow-up (Stilley)."
+    },
+    {
+      "sourceId": "AR-SRC-017",
+      "title": "Christian Civic Action Committee v. McCuen (Ark. 1994)",
+      "documentType": "State high court opinion",
+      "authorOrAuthority": "Arkansas Supreme Court",
+      "courtOrAgency": "Arkansas Supreme Court",
+      "identifier": "318 Ark. 241, 884 S.W.2d 605 (1994)",
+      "date": "1994",
+      "url": null,
+      "localArchivedPath": null,
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "ballot title",
+        "liberal construction"
+      ],
+      "keyPropositions": [
+        "Ballot title misleading standards",
+        "initiative power at heart of democratic institutions language"
+      ],
+      "relevantSections": "title sufficiency",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "requires_follow_up for local PDF."
+    },
+    {
+      "sourceId": "AR-SRC-018",
+      "title": "Arkansas Hotels & Entertainment v. Martin (Ark. 2012)",
+      "documentType": "State high court opinion",
+      "authorOrAuthority": "Arkansas Supreme Court",
+      "courtOrAgency": "Arkansas Supreme Court",
+      "identifier": "2012 Ark. 335, 423 S.W.3d 49",
+      "date": "2012",
+      "url": null,
+      "localArchivedPath": null,
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "facial validity"
+      ],
+      "keyPropositions": [
+        "Facial sufficiency upon submission"
+      ],
+      "relevantSections": "holding on facial count",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Cited in Cowles."
+    },
+    {
+      "sourceId": "AR-SRC-019",
+      "title": "Zook v. Martin (Ark. 2018)",
+      "documentType": "State high court opinion",
+      "authorOrAuthority": "Arkansas Supreme Court",
+      "courtOrAgency": "Arkansas Supreme Court",
+      "identifier": "2018 Ark. 306, 558 S.W.3d 385",
+      "date": "2018",
+      "url": null,
+      "localArchivedPath": null,
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "signature verification"
+      ],
+      "keyPropositions": [
+        "Verification-stage sufficiency"
+      ],
+      "relevantSections": "verification analysis",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Cited in Cowles taxonomy."
+    },
+    {
+      "sourceId": "AR-SRC-020",
+      "title": "Page v. McCuen (Ark.) — ballot title complexity line",
+      "documentType": "State high court opinion",
+      "authorOrAuthority": "Arkansas Supreme Court",
+      "courtOrAgency": "Arkansas Supreme Court",
+      "identifier": "Page v. McCuen (confirm pinpoint cite)",
+      "date": null,
+      "url": null,
+      "localArchivedPath": null,
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "ballot title",
+        "complexity"
+      ],
+      "keyPropositions": [
+        "Complexity/scope title problems"
+      ],
+      "relevantSections": "TBD",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "requires_follow_up",
+      "notes": "Exact citation and holding text need local retrieval."
+    },
+    {
+      "sourceId": "AR-SRC-021",
+      "title": "Citizens United v. FEC (federal supremacy context)",
+      "documentType": "SCOTUS opinion",
+      "authorOrAuthority": "Supreme Court of the United States",
+      "courtOrAgency": "SCOTUS",
+      "identifier": "558 U.S. 310 (2010)",
+      "date": "2010-01-21",
+      "url": "https://www.supremecourt.gov/opinions/09pdf/08-205.pdf",
+      "localArchivedPath": null,
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "federal supremacy",
+        "hard boundary"
+      ],
+      "keyPropositions": [
+        "Federal holding cannot be overturned by state law alone"
+      ],
+      "relevantSections": "majority holding",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Cross-ref Phase 1A CU corpus."
+    },
+    {
+      "sourceId": "AR-SRC-022",
+      "title": "Arkansas Advocate — coverage of League Act 236 ruling (Tier 3)",
+      "documentType": "News article",
+      "authorOrAuthority": "Arkansas Advocate",
+      "courtOrAgency": "n/a",
+      "identifier": "news 2026-02-13",
+      "date": "2026-02-13",
+      "url": "https://arkansasadvocate.com/2026/02/13/arkansas-judge-blocks-state-law-increasing-signature-requirement-for-ballot-measures/",
+      "localArchivedPath": null,
+      "tier": 3,
+      "primaryOrSecondary": "secondary",
+      "officialOrUnofficial": "unofficial",
+      "topicTags": [
+        "Act 236",
+        "appeal intent"
+      ],
+      "keyPropositions": [
+        "Reports circuit injunction and AG appeal statement"
+      ],
+      "relevantSections": "article",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Tier 3 only — not sole support for holdings."
+    },
+    {
+      "sourceId": "AR-SRC-023",
+      "title": "KARK — AG plans to appeal League ruling (Tier 3)",
+      "documentType": "News article",
+      "authorOrAuthority": "KARK",
+      "courtOrAgency": "n/a",
+      "identifier": "news",
+      "date": "2026-02",
+      "url": "https://www.kark.com/news/state-news/court-rules-in-favor-of-2023-lawsuit-against-changes-to-arkansas-voter-petition-requirements/",
+      "localArchivedPath": null,
+      "tier": 3,
+      "primaryOrSecondary": "secondary",
+      "officialOrUnofficial": "unofficial",
+      "topicTags": [
+        "appeal risk"
+      ],
+      "keyPropositions": [
+        "AG office statement planning appeal"
+      ],
+      "relevantSections": "article",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Tier 3 litigation-posture lead only."
+    },
+    {
+      "sourceId": "AR-SRC-024",
+      "title": "Federal LWV v. Jester W.D. Ark. order (June 30, 2026) — research pointer",
+      "documentType": "Federal district court order (pointer)",
+      "authorOrAuthority": "U.D. Dist. Ct. W.D. Ark. (Brooks, C.J.)",
+      "courtOrAgency": "W.D. Ark.",
+      "identifier": "5:25-cv-05087-TLB Doc. 135",
+      "date": "2026-06-30",
+      "url": "https://arkansasadvocate.com/wp-content/uploads/2026/07/20260630_LWV_v_Jester_Order.pdf",
+      "localArchivedPath": null,
+      "tier": 1,
+      "primaryOrSecondary": "primary",
+      "officialOrUnofficial": "official",
+      "topicTags": [
+        "2025 canvasser acts",
+        "First Amendment"
+      ],
+      "keyPropositions": [
+        "Addresses multiple 2025 restriction statutes; remaining issues for trial"
+      ],
+      "relevantSections": "order",
+      "dateAccessed": "2026-07-27",
+      "dateLastVerified": null,
+      "copyrightNotes": "Prefer paraphrase; short quotes only with pinpoint.",
+      "status": "identified",
+      "notes": "Archive locally in federal-litigation follow-up; not final SCOTUS."
+    }
+  ],
+  "minimumRequired": 20,
+  "updatedAt": "2026-07-27",
+  "gate": "CLOSED",
+  "phase": "1B",
+  "sourceCount": 24
+}

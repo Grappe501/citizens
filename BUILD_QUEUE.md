@@ -15,9 +15,9 @@ APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 
 <!-- BEGIN GENERATED: BUILD_QUEUE -->
 Active slice: none
-Next ready slice: CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0
-Completed count: 3
-Queued count: 4
+Next ready slice: CITIZENS-PHASE-1C-HAWAII-LEGISLATIVE-CASE-STUDY-1.0
+Completed count: 4
+Queued count: 3
 Blocked count: 0
 Implementation authorized: false
 Documentation gate: CLOSED
@@ -30,27 +30,18 @@ Synced from: .project/SLICE_QUEUE.json
 
 | Field | Value |
 |---|---|
-| Slice ID | `CITIZENS-PHASE-0-MASTER-DOCUMENTATION-FOUNDATION-1.0` |
-| Phase | 0 — Master Documentation Foundation |
+| Slice ID | none (Phase 1B complete) |
+| Phase | 1 — Legal and Research Foundation |
 | Owner executor | Burt |
 | Planning authority | Ernie |
 | Final authority | Steve |
-| Objective | Establish complete Markdown planning framework, registries, validators, and domain planning specs |
+| Objective | Next: Hawaii legislative case study (Phase 1C) |
 | Code allowed | No |
-| Expected exit | Phase 0 complete; next ready = Phase 1A; gate still CLOSED |
+| Expected exit | Phase 1C research complete; gate still CLOSED |
 
 ### Active slice required outputs
 
-| Output | Path / artifact |
-|---|---|
-| Phase roadmap | `PHASE_ROADMAP.md` + `.project/PHASE_ROADMAP.json` |
-| Documentation registry | `DOCUMENTATION_REGISTRY.md` + `.project/DOCUMENTATION_REGISTRY.json` |
-| Build queue | `BUILD_QUEUE.md` + `.project/SLICE_QUEUE.json` |
-| Decision / dependency / risk / questions | Root registers + `.project` mirrors |
-| Content / research / launch dashboards | `CONTENT_STATUS.md`, `RESEARCH_STATUS.md`, `LAUNCH_READINESS.md` |
-| Domain planning docs | `docs/01`–`docs/16` planning set per Phase 0 instruction §12 |
-| Validators | `scripts/validate-documentation-foundation.ps1`, inventory, sync scripts |
-| Audits / reports | `reports/PHASE_0_*.md` |
+Phase 1B outputs are delivered under `research/arkansas-law/`, Arkansas claims register, Phase 1B validator, and `reports/PHASE_1B_*`.
 
 ---
 
@@ -58,10 +49,10 @@ Synced from: .project/SLICE_QUEUE.json
 
 | Field | Value |
 |---|---|
-| Slice ID | `CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0` |
+| Slice ID | `CITIZENS-PHASE-1C-HAWAII-LEGISLATIVE-CASE-STUDY-1.0` |
 | Phase | 1 — Legal and Research Foundation |
-| Prerequisite | Phase 0 completion (documentation foundation present) |
-| Why ready after Phase 0 | Research specs, citation standard, claims-register spec, and research folders exist |
+| Prerequisite | Phase 1B complete (Arkansas pathway map available); DEP-003 official Hawaii bill IDs |
+| Why ready after Phase 1B | Arkansas legal vehicles identified; Hawaii case study can proceed without app code |
 | Blocks implementation? | No — research only |
 | Steve required to start? | No |
 
@@ -71,11 +62,10 @@ Synced from: .project/SLICE_QUEUE.json
 
 | Order | Slice ID | Depends on |
 |---|---|---|
-| 1 | `CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0` | 1A recommended before deep Arkansas claims cross-links; may proceed after Phase 0 if Ernie sequences otherwise, but queue order is 1A→1B |
-| 2 | `CITIZENS-PHASE-1C-HAWAII-LEGISLATIVE-CASE-STUDY-1.0` | Exact bill identification sources (DEP-003) |
-| 3 | `CITIZENS-PHASE-1D-MONTANA-BALLOT-AND-LEGISLATIVE-CASE-STUDY-1.0` | Exact measure/history identification (DEP-004) |
-| 4 | `CITIZENS-PHASE-1E-FEDERAL-AND-STATE-REFORM-OPTIONS-1.0` | 1A–1D inputs preferred for accurate option framing |
-| 5 | `CITIZENS-PHASE-1F-LEGAL-CLAIMS-REGISTER-AND-RESEARCH-AUDIT-1.0` | 1A–1E claims material |
+| 1 | `CITIZENS-PHASE-1C-HAWAII-LEGISLATIVE-CASE-STUDY-1.0` | Exact bill identification sources (DEP-003) |
+| 2 | `CITIZENS-PHASE-1D-MONTANA-BALLOT-AND-LEGISLATIVE-CASE-STUDY-1.0` | Exact measure/history identification (DEP-004) |
+| 3 | `CITIZENS-PHASE-1E-FEDERAL-AND-STATE-REFORM-OPTIONS-1.0` | 1A–1D inputs preferred for accurate option framing |
+| 4 | `CITIZENS-PHASE-1F-LEGAL-CLAIMS-REGISTER-AND-RESEARCH-AUDIT-1.0` | 1A–1E claims material |
 
 ---
 
@@ -97,6 +87,9 @@ Synced from: .project/SLICE_QUEUE.json
 | Slice ID | Completed | Evidence |
 |---|---|---|
 | `CITIZENS-PHASE-NEGATIVE-1-GOVERNANCE-AND-H-DRIVE-CONTROL-1.0` | 2026-07-27 | `reports/PHASE_NEGATIVE_1_COMPLETION_REPORT.md`; governance PASS; H-drive PASS |
+| `CITIZENS-PHASE-0-MASTER-DOCUMENTATION-FOUNDATION-1.0` | 2026-07-27 | `reports/PHASE_0_COMPLETION_REPORT.md`; docs foundation validators |
+| `CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0` | 2026-07-27 | `reports/PHASE_1A_COMPLETION_REPORT.md`; CU research corpus |
+| `CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0` | 2026-07-27 | `reports/PHASE_1B_COMPLETION_REPORT.md`; `research/arkansas-law/`; Arkansas claims register |
 
 ---
 
@@ -124,8 +117,10 @@ Full purpose/IO/gates: `PHASE_ROADMAP.md`.
 | Dependent | Prerequisite | Status |
 |---|---|---|
 | Phase 0 active work | Phase −1 complete | Met |
-| Phase 1A start | Phase 0 foundation (research control system) | In progress this slice |
-| Phase 1 public claims use | Primary sources + claims register | Not started |
+| Phase 1A | Phase 0 foundation | Met |
+| Phase 1B | Phase 1A (recommended) | Met (planning corpus) |
+| Phase 1C start | Phase 1B complete; DEP-003 Hawaii bill IDs | Ready for research start |
+| Phase 1 public claims use | Primary sources + claims register verification | In progress (ledgers exist; public freeze not ready) |
 | Content Phase 2 | Phase 1 research enough for high-risk claims | Not started |
 | Implementation | Phase 7 PASS + Steve | Blocked by gate |
 | Netlify production deploy | GitHub remote + site + app (post-gate) | Pending remote |
@@ -203,4 +198,3 @@ Do not create or populate as application implementation:
 DOCUMENTATION GATE: CLOSED
 APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 ```
-

@@ -9,9 +9,9 @@ APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 **Canonical root:** `H:\citizens`
 **Document role:** Operating index of Architecture Decision Records (ADR-001–ADR-024)
 **Authority:** Steve accepts; Ernie recommends; Burt records and implements only after authorization
-**Last updated:** 2026-07-27
+**Last updated:** 2026-07-27 (Phase 1B complete — no new ADR acceptances; research only)
 
-**Phase 0 rule:** Do not invent final technical choices. Recommendations may exist; status stays Proposed or Deferred until a later authorized decision slice.
+**Phase 1B note:** No architecture decisions were accepted or changed. Arkansas research does not authorize implementation.
 
 Status vocabulary: `Proposed` · `Under Review` · `Accepted` · `Accepted (high-level)` · `Deferred` · `Superseded` · `Rejected`
 

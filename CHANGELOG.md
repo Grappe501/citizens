@@ -1,5 +1,25 @@
 # CHANGELOG
 
+## Phase 1B — Arkansas Constitutional and Statutory Research
+
+**Slice:** `CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0`
+**Date:** 2026-07-27
+
+### Added
+
+- `research/arkansas-law/` constitutional/statutory I&R research corpus (framework, crosswalk, master file, referral, ballot title, canvasser, timing, signatures/distribution, filing/cure, SOS process, CU response pathways, pledge vs signature, misconception matrix, timelines, public-content readiness)
+- Source manifest (24 sources) + Arkansas ballot-law claims register (80 claims) + quote ledger + case index (10 cases) + case briefs
+- Local archives: SOS 2025–2026 I&R Handbook PDF; Act 236 PDF; *League v. Jester* ruling; *Cowles v. Thurston* PDF; SOS I&R page HTML
+- `scripts/validate-phase-1b-arkansas-law.ps1` and Phase 1B audit/completion reports
+
+### Explicitly not done
+
+- No final public Arkansas-process copy
+- No Hawaii/Montana case-study completion
+- No application code or packages
+- Documentation gate remains CLOSED
+- Implementation remains NOT AUTHORIZED
+
 ## Phase 1A — Citizens United Primary Research
 
 **Slice:** `CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0`

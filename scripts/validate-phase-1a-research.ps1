@@ -123,9 +123,11 @@ $build = Get-Content (Join-Path $Root ".project\BUILD_STATE.json") -Raw | Conver
 $progress = Get-Content (Join-Path $Root ".project\PROGRESS_SNAPSHOT.json") -Raw | ConvertFrom-Json
 $handoff = Get-Content (Join-Path $Root "docs\19-handoffs\CURRENT_THREAD_HANDOFF.md") -Raw
 
-if ($build.currentPhase -match 'Phase 1A complete|Phase 1' -or $queue.completedSlices -contains 'CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0') {
+if ($queue.completedSlices -contains 'CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0') {
+  # Phase 1A remains historically complete; queue may now point to Phase 1C.
+} elseif ($queue.completedSlices -contains 'CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0') {
   if ($queue.nextReadySlice -ne 'CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0') {
-    Fail "After 1A complete, nextReady must be Phase 1B"
+    Fail "After 1A complete (and before 1B), nextReady must be Phase 1B"
   }
   if ($handoff -notmatch 'CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0') {
     Fail "Handoff next slice mismatch"
@@ -133,8 +135,13 @@ if ($build.currentPhase -match 'Phase 1A complete|Phase 1' -or $queue.completedS
 }
 
 if ($progress.domains.implementation -gt 0) { Fail "Implementation progress must stay 0" }
-if ($progress.domains.legalVerification -gt 40) { Fail "Legal verification progress inflated beyond Phase 1A evidence" }
-if ($progress.domains.research -gt 45) { Fail "Research progress inflated beyond Phase 1A evidence" }
+if ($queue.completedSlices -notcontains 'CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0') {
+  if ($progress.domains.legalVerification -gt 40) { Fail "Legal verification progress inflated beyond Phase 1A evidence" }
+  if ($progress.domains.research -gt 45) { Fail "Research progress inflated beyond Phase 1A evidence" }
+} else {
+  if ($progress.domains.legalVerification -gt 55) { Fail "Legal verification progress inflated beyond Phase 1B evidence" }
+  if ($progress.domains.research -gt 60) { Fail "Research progress inflated beyond Phase 1B evidence" }
+}
 
 $prohibited = @("package.json","node_modules","src","app","pages","components","public","api","prisma",".next","dist","build")
 foreach ($d in $prohibited) { if (Test-Path (Join-Path $Root $d)) { Fail "Prohibited path: $d" } }

@@ -10,22 +10,22 @@ APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 **Document role:** Evidence-based launch readiness dashboard
 **Last updated:** 2026-07-27
 
-**Method:** Percentages reflect durable artifacts present—not optimism. Phase 0 raises planning scaffolding only. Overall launch readiness remains approximately **10%**.
+**Method:** Percentages reflect durable artifacts present—not optimism. Phase 1B raises Arkansas ballot-law research evidence. Overall launch readiness remains approximately **20%**.
 
 ---
 
 <!-- BEGIN GENERATED: LAUNCH_READINESS -->
-Overall launch readiness (evidence-based): 15%
+Overall launch readiness (evidence-based): 20%
 Documentation gate: CLOSED
 Implementation authorization: NOT AUTHORIZED
 GitHub remote: pending Steve account-level setup
-Netlify: not applicable in Phase 1A
+Netlify: not applicable in Phase 1B
 Synced from: .project/PROGRESS_SNAPSHOT.json and BUILD_STATE.json
 
 Progress bars:
 Governance               [##########] 100%
-Research                 [###-------] 30%
-Legal verification       [##--------] 20%
+Research                 [#####-----] 50%
+Legal verification       [####------] 40%
 Content architecture     [##--------] 20%
 UX architecture          [##--------] 20%
 Visual design            [#---------] 10%
@@ -38,7 +38,7 @@ Accessibility            [##--------] 20%
 Testing                  [##--------] 20%
 Deployment               [##--------] 20%
 Implementation           [----------] 0%
-Launch readiness         [##--------] 15%
+Launch readiness         [##--------] 20%
 <!-- END GENERATED: LAUNCH_READINESS -->
 
 ---
@@ -103,4 +103,3 @@ Launch readiness         [##--------] 15%
 DOCUMENTATION GATE: CLOSED
 APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 ```
-

@@ -1,8 +1,8 @@
 {
   "domains": {
     "governance": 100,
-    "research": 30,
-    "legalVerification": 20,
+    "research": 50,
+    "legalVerification": 40,
     "contentArchitecture": 20,
     "uxArchitecture": 20,
     "visualDesign": 10,
@@ -15,14 +15,14 @@
     "testing": 20,
     "deployment": 20,
     "implementation": 0,
-    "launchReadiness": 15
+    "launchReadiness": 20
   },
   "evidence": {
-    "research": ["research/citizens-united/", "RESEARCH_STATUS.md"],
-    "legalVerification": ["research/citation-ledger/CITIZENS_UNITED_LEGAL_CLAIMS_REGISTER.json", "reports/PHASE_1A_CLAIM_VERIFICATION_AUDIT.md"],
+    "research": ["research/arkansas-law/", "research/citizens-united/", "RESEARCH_STATUS.md"],
+    "legalVerification": ["research/citation-ledger/ARKANSAS_BALLOT_LAW_CLAIMS_REGISTER.json", "reports/PHASE_1B_CLAIM_VERIFICATION_AUDIT.md"],
     "implementation": []
   },
   "documentationGate": "CLOSED",
   "implementationAuthorized": false,
-  "updatedAt": "2026-07-27T16:45:00-05:00"
+  "updatedAt": "2026-07-27T17:20:00-05:00"
 }

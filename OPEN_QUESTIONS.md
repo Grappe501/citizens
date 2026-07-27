@@ -50,7 +50,7 @@ APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 | ID | Question | Resolution window | Phase 1 marker | Notes |
 |---|---|---|---|---|
 | OQ-L-001 | What exact holdings and non-holdings must every public CU summary include? | Phase 1A/1F | resolved during Phase 1 | Primary research task |
-| OQ-L-002 | What are the current Arkansas initiative, referendum, and constitutional amendment requirements? | Phase 1B/1F | resolved during Phase 1 | DEP-001/002 |
+| OQ-L-002 | What are the current Arkansas initiative, referendum, and constitutional amendment requirements? | Phase 1B/1F | Phase 1B planning-complete; public verification continues in 1F | DEP-001/002 partially satisfied by `research/arkansas-law/`; litigation follow-ups remain |
 | OQ-L-003 | What is the exact Hawaii legislative vehicle and status for the case study? | Phase 1C | resolved during Phase 1 | DEP-003 |
 | OQ-L-004 | What is the exact Montana measure/history and outcome framing? | Phase 1D | resolved during Phase 1 | DEP-004 |
 | OQ-L-005 | Which federal and state reform options can be described without implying unlawful state power? | Phase 1E/1F | resolved during Phase 1 | Pair with RISK-001 |

@@ -1,25 +1,25 @@
 {
   "documentationGate": "CLOSED",
   "implementationAuthorized": false,
-  "updatedAt": "2026-07-27T16:08:00-05:00",
+  "updatedAt": "2026-07-27T17:30:00-05:00",
   "dependencies": [
     {
       "id": "DEP-001",
       "dependent": "Phase 1B Arkansas research; Arkansas law pages; signature-rule content",
       "prerequisite": "Current Arkansas constitutional and statutory primary sources",
       "owner": "Burt (retrieve); Ernie (method); Steve (accept risk posture)",
-      "status": "open",
-      "blockingEffect": "Cannot mark Arkansas process claims verified",
-      "resolutionPath": "Follow ARKANSAS_LAW_VERIFICATION_CHECKLIST.md; record sources in research/arkansas/"
+      "status": "resolved_research_open_public_verification",
+      "blockingEffect": "Public Arkansas process claims cannot be marked verified for publication without claim-level verification + counsel",
+      "resolutionPath": "Phase 1B corpus under research/arkansas-law/; continue claim verification in Phase 1F before public freeze"
     },
     {
       "id": "DEP-002",
       "dependent": "Public claims about initiative/referendum signature windows and deadlines",
       "prerequisite": "Statutory text plus any controlling litigation/Attorney General or official election guidance verification",
       "owner": "Burt / Ernie",
-      "status": "open",
+      "status": "in_progress",
       "blockingEffect": "Misstatement risk High if published early",
-      "resolutionPath": "Verify in 1B/1F; withhold public final numbers until claims register says verified"
+      "resolutionPath": "Timing/distribution analyses in research/arkansas-law/; withhold public final numbers until claims register says verified (1F)"
     },
     {
       "id": "DEP-003",
@@ -68,7 +68,7 @@
     },
     {
       "id": "DEP-008",
-      "dependent": "Phases 8–13 implementation slices",
+      "dependent": "Phases 8\u201313 implementation slices",
       "prerequisite": "Documentation gate PASS + Steve implementation authorization",
       "owner": "Steve / Ernie audit / Burt",
       "status": "open",
@@ -86,12 +86,12 @@
     },
     {
       "id": "DEP-010",
-      "dependent": "Phase 2 content–legal alignment audit",
+      "dependent": "Phase 2 content\u2013legal alignment audit",
       "prerequisite": "Phase 1F legal claims register with statuses",
       "owner": "Burt / Ernie",
       "status": "open",
       "blockingEffect": "Content cannot claim legal alignment",
-      "resolutionPath": "Finish 1A–1F; link claim IDs in content matrix"
+      "resolutionPath": "Finish 1A\u20131F; link claim IDs in content matrix"
     },
     {
       "id": "DEP-011",
@@ -140,7 +140,7 @@
     },
     {
       "id": "DEP-016",
-      "dependent": "Phase 0 closure → Phase 1A ready",
+      "dependent": "Phase 0 closure \u2192 Phase 1A ready",
       "prerequisite": "Phase 0 validators PASS; research control docs present",
       "owner": "Burt",
       "status": "in_progress",

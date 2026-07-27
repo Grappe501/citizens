@@ -1,0 +1,169 @@
+{
+  "cases": [
+    {
+      "caseId": "AR-CASE-001",
+      "slug": "cowles-v-thurston-2024",
+      "name": "Cowles v. Thurston",
+      "citation": "CV-24-455; 695 S.W.3d 60 (Ark. 2024)",
+      "court": "Arkansas Supreme Court",
+      "year": 2024,
+      "topics": [
+        "paid canvassers",
+        "training certification",
+        "facial sufficiency"
+      ],
+      "briefPath": "case-law/cowles-v-thurston-2024.md",
+      "primarySource": "AR-SRC-005",
+      "researchStatus": "source_identified",
+      "finality": "state high court"
+    },
+    {
+      "caseId": "AR-CASE-002",
+      "slug": "league-of-women-voters-v-jester-2026",
+      "name": "League of Women Voters of Arkansas v. Jester",
+      "citation": "60CV-23-1816 (Pulaski Cir. Ct. Feb. 12, 2026)",
+      "court": "Pulaski County Circuit Court",
+      "year": 2026,
+      "topics": [
+        "Act 236",
+        "15 vs 50 counties",
+        "injunction"
+      ],
+      "briefPath": "case-law/league-of-women-voters-v-jester-2026.md",
+      "primarySource": "AR-SRC-004",
+      "researchStatus": "pending_litigation",
+      "finality": "circuit only — appeal risk; not SCOTUS"
+    },
+    {
+      "caseId": "AR-CASE-003",
+      "slug": "may-v-daniels-2004",
+      "name": "May v. Daniels",
+      "citation": "359 Ark. 100, 194 S.W.3d 771 (2004)",
+      "court": "Arkansas Supreme Court",
+      "year": 2004,
+      "topics": [
+        "ballot title",
+        "popular name"
+      ],
+      "briefPath": "case-law/may-v-daniels-2004.md",
+      "primarySource": "AR-SRC-015",
+      "researchStatus": "source_identified",
+      "finality": "state high court"
+    },
+    {
+      "caseId": "AR-CASE-004",
+      "slug": "finn-v-mccuen-1990",
+      "name": "Finn v. McCuen",
+      "citation": "303 Ark. 418, 798 S.W.2d 34 (1990)",
+      "court": "Arkansas Supreme Court",
+      "year": 1990,
+      "topics": [
+        "jurisdiction",
+        "petition sufficiency"
+      ],
+      "briefPath": "case-law/finn-v-mccuen-1990.md",
+      "primarySource": "AR-SRC-016",
+      "researchStatus": "requires_follow_up",
+      "finality": "state high court; later treatment TBD"
+    },
+    {
+      "caseId": "AR-CASE-005",
+      "slug": "christian-civic-action-committee-v-mccuen-1994",
+      "name": "Christian Civic Action Committee v. McCuen",
+      "citation": "318 Ark. 241, 884 S.W.2d 605 (1994)",
+      "court": "Arkansas Supreme Court",
+      "year": 1994,
+      "topics": [
+        "ballot title",
+        "misleading"
+      ],
+      "briefPath": "case-law/christian-civic-action-committee-v-mccuen-1994.md",
+      "primarySource": "AR-SRC-017",
+      "researchStatus": "requires_follow_up",
+      "finality": "state high court"
+    },
+    {
+      "caseId": "AR-CASE-006",
+      "slug": "page-v-mccuen",
+      "name": "Page v. McCuen",
+      "citation": "confirm official reporter cite",
+      "court": "Arkansas Supreme Court",
+      "year": null,
+      "topics": [
+        "ballot title",
+        "complexity"
+      ],
+      "briefPath": "case-law/page-v-mccuen.md",
+      "primarySource": "AR-SRC-020",
+      "researchStatus": "requires_follow_up",
+      "finality": "state high court (cite TBD)"
+    },
+    {
+      "caseId": "AR-CASE-007",
+      "slug": "arkansas-hotels-v-martin-2012",
+      "name": "Arkansas Hotels & Entertainment, Inc. v. Martin",
+      "citation": "2012 Ark. 335, 423 S.W.3d 49",
+      "court": "Arkansas Supreme Court",
+      "year": 2012,
+      "topics": [
+        "facial sufficiency"
+      ],
+      "briefPath": "case-law/arkansas-hotels-v-martin-2012.md",
+      "primarySource": "AR-SRC-018",
+      "researchStatus": "source_identified",
+      "finality": "state high court"
+    },
+    {
+      "caseId": "AR-CASE-008",
+      "slug": "zook-v-martin-2018",
+      "name": "Zook v. Martin",
+      "citation": "2018 Ark. 306, 558 S.W.3d 385",
+      "court": "Arkansas Supreme Court",
+      "year": 2018,
+      "topics": [
+        "signature verification",
+        "cure context"
+      ],
+      "briefPath": "case-law/zook-v-martin-2018.md",
+      "primarySource": "AR-SRC-019",
+      "researchStatus": "source_identified",
+      "finality": "state high court"
+    },
+    {
+      "caseId": "AR-CASE-009",
+      "slug": "knight-v-martin-2018",
+      "name": "Knight v. Martin",
+      "citation": "2018 Ark. 280, 556 S.W.3d 501",
+      "court": "Arkansas Supreme Court",
+      "year": 2018,
+      "topics": [
+        "ballot title stage"
+      ],
+      "briefPath": "case-law/knight-v-martin-2018.md",
+      "primarySource": null,
+      "researchStatus": "requires_follow_up",
+      "finality": "state high court"
+    },
+    {
+      "caseId": "AR-CASE-010",
+      "slug": "league-of-women-voters-v-jester-wd-ark-2025",
+      "name": "League of Women Voters of Arkansas v. Jester (federal)",
+      "citation": "No. 5:25-cv-05087-TLB (W.D. Ark.)",
+      "court": "U.S. District Court, W.D. Arkansas",
+      "year": 2025,
+      "topics": [
+        "2025 canvasser Acts",
+        "First Amendment",
+        "injunction"
+      ],
+      "briefPath": "federal-litigation/league-of-women-voters-v-jester-wd-ark-2025.md",
+      "primarySource": "AR-SRC-024",
+      "researchStatus": "pending_litigation",
+      "finality": "district court / appeal activity — not SCOTUS"
+    }
+  ],
+  "updatedAt": "2026-07-27",
+  "gate": "CLOSED",
+  "phase": "1B",
+  "caseCount": 10
+}

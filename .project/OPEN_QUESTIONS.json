@@ -1,7 +1,7 @@
 {
   "documentationGate": "CLOSED",
   "implementationAuthorized": false,
-  "updatedAt": "2026-07-27T16:08:00-05:00",
+  "updatedAt": "2026-07-27T17:30:00-05:00",
   "questions": [
     {
       "id": "OQ-S-001",
@@ -129,7 +129,8 @@
       "question": "What are the current Arkansas initiative, referendum, and constitutional amendment requirements?",
       "blocksNextSlice": false,
       "canRemainUnresolvedInPhase1": false,
-      "status": "open"
+      "status": "phase_1b_planning_complete_1f_continues",
+      "notes": "Arkansas corpus under research/arkansas-law/; public verification continues in 1F; litigation follow-ups remain"
     },
     {
       "id": "OQ-L-003",

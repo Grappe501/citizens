@@ -7,27 +7,19 @@ APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 
 ## Purpose
 
-Workspace for Arkansas-specific research: constitutional and statutory context, lawful state-level response options, and organizing-relevant official materials. Educational claims about Arkansas options must stay qualified and source-backed; Phase -1 does not decide those claims.
+Workspace for Arkansas-specific research: constitutional and statutory context, lawful state-level response options, and organizing-relevant official materials.
 
-## Phase -1 rules
+## Phase 1B status
 
-Do **NOT** download legal materials, scrape, save PDFs, make legal findings, draft public claims, or populate conclusions. Especially avoid any draft that suggests Arkansas can unilaterally overturn a U.S. Supreme Court decision.
+Primary Arkansas I&R research ledgers and case materials live under `research/arkansas-law/` and `research/citation-ledger/` (`ARKANSAS_BALLOT_*`). This folder remains for broader Arkansas topic notes.
 
-## Expected later
+## Hard boundary
 
-- Question lists aligned to `docs/01-vision` guardrails
-- Primary statute/constitution targets (index only until authorized)
-- Citation-ledger rows for proposed Arkansas claims
-
-## Source tiers (apply when populating later)
-
-Primary source · Authoritative analysis · Secondary explanation · Advocacy source · Unverified lead · Archived source
-
-## Current status
-
-Phase -1 / scaffolding. Core launch jurisdiction for the product narrative.
+Educational claims must not imply Arkansas can unilaterally overturn a U.S. Supreme Court decision.
 
 ## Gate
 
 - **DOCUMENTATION GATE: CLOSED**
 - **APPLICATION IMPLEMENTATION: NOT AUTHORIZED**
+
+**Research date:** 2026-07-27
