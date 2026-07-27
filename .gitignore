@@ -27,3 +27,7 @@ logs/*
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Optional noisy HTML research snapshots (PDFs retained)
+research/citizens-united/archives/*.html
+

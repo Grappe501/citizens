@@ -12,11 +12,10 @@ APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 
 **Rules**
 
-- Current status for all Phase 1 topics: `not_started`
-- Last verified: `none`
-- Claims produced: `none`
-- Do not mark research complete in Phase 0 planning specs
-- Legal-risk level reflects harm if wrong public claims ship, not current progress
+- Phase 1A Citizens United primary research: `complete` for federal case foundation (not launch-complete)
+- Other Phase 1 topics remain `not_started`
+- Do not mark all legal verification complete
+- Legal-risk level reflects harm if wrong public claims ship
 
 ---
 
@@ -24,7 +23,7 @@ APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 
 | Topic | Research question | Primary sources needed | Secondary sources needed | Current status | Legal-risk level | Last verified | Responsible slice | Claims produced | Open issues |
 |---|---|---|---|---|---|---|---|---|---|
-| Citizens United primary | What did the Court hold, what did it not hold, and what do the majority and dissent say that public education must not distort? | U.S. Reports / official slip opinion; docket materials as needed; controlling excerpts | Reputable summaries only as finding aids, never as authority | not_started | High | none | `CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0` | none | OQ-L-001; RISK-001 framing discipline |
+| Citizens United primary | What did the Court hold, what did it not hold, and what do the majority and dissent say that public education must not distort? | U.S. Reports / official opinion materials; docket/QP; FEC summaries | Reputable summaries as finding aids only | complete (federal foundation) | High | 2026-07-27 (partial; ongoing enrichment) | `CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0` | 55 registered claims | Public copy not approved; spending data follow-up; Title 52 current-text checks |
 | Arkansas constitutional and statutory law | What lawful state pathways and limits exist for Arkansans regarding campaign-finance-related reforms and ballot measures? | Arkansas Constitution; Arkansas Code; official election/initiative materials; AG or court opinions where controlling | Secondary commentaries as pointers only | not_started | High | none | `CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0` | none | DEP-001; DEP-002; RISK-002; RISK-005 |
 | Hawaii legislative case study | What exact Hawaii legislative vehicle(s) and outcomes form an accurate case study for Arkansas audiences? | Hawaii Legislature official bill text/status history; session records | News explainers only as leads | not_started | High | none | `CITIZENS-PHASE-1C-HAWAII-LEGISLATIVE-CASE-STUDY-1.0` | none | DEP-003; RISK-003; OQ-L-003 |
 | Montana ballot and legislative case study | What exact Montana measure/history and results should the case study report? | Official Montana ballot measure texts, canvassing/results, legislative history as applicable | Secondary explainers as leads only | not_started | High | none | `CITIZENS-PHASE-1D-MONTANA-BALLOT-AND-LEGISLATIVE-CASE-STUDY-1.0` | none | DEP-004; RISK-004; OQ-L-004 |

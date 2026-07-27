@@ -1,5 +1,26 @@
 # CHANGELOG
 
+## Phase 1A — Citizens United Primary Research
+
+**Slice:** `CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0`
+**Date:** 2026-07-27
+
+### Added
+
+- `research/citizens-united/` primary research corpus (master case file, opinion analyses, statutory framework, Super PAC/SpeechNow, dark money, public-content readiness)
+- Ten campaign-finance case briefs; timeline; misconception and arguments matrices
+- Source manifest + legal claims register (55 claims) + quote ledger
+- Spending data plan/findings with methodology limits
+- H:-local archives (FEC opinion PDF, U.S. Reports vol. 558, QP PDF, FEC/SCOTUS pages)
+- `scripts/validate-phase-1a-research.ps1` and Phase 1A audit reports
+
+### Explicitly not done
+
+- No public final website copy
+- No Arkansas/Hawaii/Montana completed case studies
+- No application code or packages
+- Documentation gate remains CLOSED
+
 ## Phase 0 — Master Documentation Foundation
 
 **Slice:** `CITIZENS-PHASE-0-MASTER-DOCUMENTATION-FOUNDATION-1.0`

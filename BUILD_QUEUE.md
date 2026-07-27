@@ -15,9 +15,9 @@ APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 
 <!-- BEGIN GENERATED: BUILD_QUEUE -->
 Active slice: none
-Next ready slice: CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0
-Completed count: 2
-Queued count: 5
+Next ready slice: CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0
+Completed count: 3
+Queued count: 4
 Blocked count: 0
 Implementation authorized: false
 Documentation gate: CLOSED
@@ -203,3 +203,4 @@ Do not create or populate as application implementation:
 DOCUMENTATION GATE: CLOSED
 APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 ```
+

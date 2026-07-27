@@ -1,8 +1,8 @@
 {
   "domains": {
     "governance": 100,
-    "research": 10,
-    "legalVerification": 0,
+    "research": 30,
+    "legalVerification": 20,
     "contentArchitecture": 20,
     "uxArchitecture": 20,
     "visualDesign": 10,
@@ -15,26 +15,14 @@
     "testing": 20,
     "deployment": 20,
     "implementation": 0,
-    "launchReadiness": 10
+    "launchReadiness": 15
   },
   "evidence": {
-    "governance": ["docs/00-governance/", "reports/PHASE_NEGATIVE_1_COMPLETION_REPORT.md"],
-    "research": ["docs/02-research/", "RESEARCH_STATUS.md"],
-    "contentArchitecture": ["docs/03-content/", "CONTENT_STATUS.md"],
-    "uxArchitecture": ["docs/05-user-experience/"],
-    "visualDesign": ["docs/06-design-system/"],
-    "dataArchitecture": ["docs/07-data/"],
-    "forms": ["docs/08-forms/"],
-    "adminPlanning": ["docs/09-admin/"],
-    "technicalArchitecture": ["docs/10-technical-architecture/"],
-    "securityAndPrivacy": ["docs/11-security-privacy/"],
-    "accessibility": ["docs/12-accessibility/"],
-    "testing": ["docs/13-testing/"],
-    "deployment": ["docs/14-deployment/"],
-    "implementation": [],
-    "launchReadiness": ["LAUNCH_READINESS.md", "docs/15-launch/"]
+    "research": ["research/citizens-united/", "RESEARCH_STATUS.md"],
+    "legalVerification": ["research/citation-ledger/CITIZENS_UNITED_LEGAL_CLAIMS_REGISTER.json", "reports/PHASE_1A_CLAIM_VERIFICATION_AUDIT.md"],
+    "implementation": []
   },
   "documentationGate": "CLOSED",
   "implementationAuthorized": false,
-  "updatedAt": "2026-07-27T16:00:00-05:00"
+  "updatedAt": "2026-07-27T16:45:00-05:00"
 }

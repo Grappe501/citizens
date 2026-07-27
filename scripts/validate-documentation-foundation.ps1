@@ -107,21 +107,23 @@ if ($queue.implementationAuthorized -eq $true) { Fail "SLICE_QUEUE implementatio
 if ($build.documentationGate -notmatch "(?i)closed") { Fail "BUILD_STATE documentationGate must be CLOSED" }
 if ($build.implementationAuthority -notmatch "(?i)not.?authorized") { Fail "BUILD_STATE implementationAuthority invalid" }
 
-# Phase statuses
+# Phase statuses / queue progression
 if ($queue.completedSlices -notcontains "CITIZENS-PHASE-NEGATIVE-1-GOVERNANCE-AND-H-DRIVE-CONTROL-1.0") {
   Fail "Phase -1 slice missing from completedSlices"
 }
 $active = [string]$queue.activeSlice
 $next = [string]$queue.nextReadySlice
-if ($active -notmatch "PHASE-0" -and $active -ne "none" -and $build.currentPhase -notmatch "Phase 0 complete") {
-  # During/after: allow active Phase 0 or complete with next 1A
-  if ($build.currentPhase -notmatch "Phase 0") { Fail "Phase 0 not active/complete in BUILD_STATE" }
-}
-if ($build.currentPhase -match "complete") {
+$completed = @($queue.completedSlices)
+
+if ($completed -contains "CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0") {
+  if ($next -ne "CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0") {
+    Fail "After Phase 1A complete, nextReadySlice must be Phase 1B"
+  }
+} elseif ($completed -contains "CITIZENS-PHASE-0-MASTER-DOCUMENTATION-FOUNDATION-1.0") {
   if ($next -ne "CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0") {
     Fail "After Phase 0 complete, nextReadySlice must be Phase 1A"
   }
-} else {
+} elseif ($build.currentPhase -match "Phase 0" -and $build.currentPhase -notmatch "complete") {
   if ($active -ne "CITIZENS-PHASE-0-MASTER-DOCUMENTATION-FOUNDATION-1.0") {
     Fail "Active slice must be Phase 0 while incomplete"
   }
