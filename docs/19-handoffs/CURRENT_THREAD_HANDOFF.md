@@ -12,9 +12,9 @@
 | **Current source of truth** | `START_HERE.md` + `MASTER_BUILD_PLAN.md` + governance under `docs/00-governance/` |
 | **Documentation gate** | CLOSED |
 | **Implementation authority** | NOT AUTHORIZED |
-| **Git state** | Local repo under `H:\citizens` (branch `main` preferred) |
-| **GitHub state** | Remote pending Steve |
-| **Netlify state** | Pending GitHub + site connection |
+| **Git state** | Local repo under `H:\citizens` on branch `main`; Phase -1 foundation commit `98e276b`; HEAD `1c06be8` |
+| **GitHub state** | Remote pending Steve account-level setup |
+| **Netlify state** | Pending GitHub repository and site connection |
 | **Known blockers** | GitHub remote; later Netlify |
 | **Known risks** | Host tools may still use `C:\` outside project control; do not configure project tooling to prefer `C:\` |
 | **Next slice** | `CITIZENS-PHASE-0-MASTER-DOCUMENTATION-FOUNDATION-1.0` |
