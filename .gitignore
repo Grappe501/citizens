@@ -1,0 +1,67 @@
+# Citizens — H-drive-only project
+# Local project root: H:\citizens
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+credentials.json
+secrets/
+
+# Dependencies (installed under H:\citizens only)
+node_modules/
+
+# Build / framework outputs
+.next/
+.nuxt/
+.output/
+dist/
+build/
+out/
+.turbo/
+.vercel/
+.netlify/
+
+# Caches and temp (kept local; structure tracked via .gitkeep)
+temp/**
+!temp/.gitkeep
+cache/**
+!cache/**/
+!cache/**/.gitkeep
+logs/**
+!logs/.gitkeep
+reports/**
+!reports/.gitkeep
+!reports/h-drive-compliance.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/
+!.vscode/extensions.json
+
+# Test / coverage
+coverage/
+playwright-report/
+test-results/
+.nyc_output/
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript incremental
+*.tsbuildinfo
+
+# Cursor / local scratch under project (if created)
+.cursor-scratch/
+.project/local/
