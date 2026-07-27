@@ -1,0 +1,31 @@
+{
+  "projectName": "Citizens",
+  "workingTitle": "Citizens United Arkansas Initiative",
+  "codename": "Citizens",
+  "canonicalRoot": "H:\\citizens",
+  "projectOwner": "Steve",
+  "planningPartner": "Ernie",
+  "implementationPartner": "Burt",
+  "documentationFirst": true,
+  "implementationAuthorized": false,
+  "defaultBranch": "main",
+  "deploymentModel": "github-to-netlify",
+  "deploymentTarget": "Netlify through GitHub",
+  "publicLaunchScope": [
+    "education",
+    "research-library",
+    "pledge-intake",
+    "volunteer-intake",
+    "leadership-intake",
+    "town-hall-interest",
+    "legislative-action-interest",
+    "basic-admin-review"
+  ],
+  "deferredScope": [
+    "full-volunteer-management",
+    "field-organizing",
+    "petition-circulation-management",
+    "automated-messaging",
+    "advanced-crm"
+  ]
+}

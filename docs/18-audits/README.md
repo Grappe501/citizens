@@ -1,24 +1,27 @@
-# Audits Index
+# Audits
 
-Pre-code audits required before the documentation gate can pass. Files will be created during Phase 0 and completed through Phase 6.
-
-## Required audits
-
-| Audit | File | Status |
-|---|---|---|
-| Documentation completeness | `DOCUMENTATION_COMPLETENESS_AUDIT.md` | Pending Phase 0 scaffold |
-| Legal research readiness | `LEGAL_RESEARCH_READINESS_AUDIT.md` | Pending |
-| Content coverage | `CONTENT_COVERAGE_AUDIT.md` | Pending |
-| Route and navigation | `ROUTE_AND_NAVIGATION_AUDIT.md` | Pending |
-| Form and consent | `FORM_AND_CONSENT_AUDIT.md` | Pending |
-| Data model | `DATA_MODEL_AUDIT.md` | Pending |
-| Security and privacy | `SECURITY_PRIVACY_AUDIT.md` | Pending |
-| Accessibility plan | `ACCESSIBILITY_PLAN_AUDIT.md` | Pending |
-| Deployment readiness | `DEPLOYMENT_READINESS_AUDIT.md` | Pending |
-| H-drive compliance | `H_DRIVE_COMPLIANCE_AUDIT.md` | Pending (script exists; formal audit pending) |
-| Scope control | `SCOPE_CONTROL_AUDIT.md` | Pending |
+**Project:** Citizens / Citizens United Arkansas Initiative
+**Folder:** `docs/18-audits/`
 
 ```text
 DOCUMENTATION GATE: CLOSED
-IMPLEMENTATION: NOT AUTHORIZED
+APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 ```
+
+## Purpose
+
+This folder holds pre-implementation audits that prove documentation, legal readiness, content, IA, forms/consent, data, security/privacy, accessibility planning, deployment readiness, H-drive compliance, scope control, and launch readiness are complete enough to open the documentation gate.
+
+Audits are evidence packages, not application code. They use [`AUDIT_TEMPLATE.md`](./AUDIT_TEMPLATE.md) and are cataloged in [`AUDIT_INDEX.md`](./AUDIT_INDEX.md).
+
+## Gate relationship
+
+```text
+DOCUMENTATION GATE: CLOSED
+```
+
+The gate **remains closed** until the required audits pass in **Phase 6** and Steve authorizes implementation. Passing a single audit early does not open the gate. Phase -1 may produce an operational H-drive compliance **report**; that report is not a gate-passing audit.
+
+## Current phase note
+
+Phase -1 establishes audit scaffolding and indexes only. Formal audit execution and PASS/FAIL judgments belong to Phase 6 (with scaffolding and interim reports allowed earlier where noted).

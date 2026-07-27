@@ -1,7 +1,7 @@
 # Deployment Return Format
 
-**Project:** Citizens  
-**Document status:** Binding for every Burt interaction return  
+**Project:** Citizens
+**Document status:** Binding for every Burt interaction return
 
 ---
 

@@ -1,2 +1,15 @@
-# Citizens project local markers (not application code)
-# Runtime state may be written here under H:\citizens only.
+# Project local markers for Citizens
+
+Machine-readable state lives in this directory:
+
+- `PROJECT_MANIFEST.json`
+- `BUILD_STATE.json`
+- `DOCUMENTATION_GATE.json`
+- `WORKSPACE_ENVIRONMENT.json`
+
+Do not store secrets here.
+
+```text
+DOCUMENTATION GATE: CLOSED
+APPLICATION IMPLEMENTATION: NOT AUTHORIZED
+```

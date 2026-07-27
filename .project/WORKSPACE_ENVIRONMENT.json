@@ -1,0 +1,21 @@
+{
+  "canonicalRoot": "H:\\citizens",
+  "processScopedOnly": true,
+  "machineWideEnvChangesForbidden": true,
+  "paths": {
+    "temp": "H:\\citizens\\temp",
+    "logs": "H:\\citizens\\logs",
+    "cache": "H:\\citizens\\cache",
+    "npmCache": "H:\\citizens\\cache\\npm",
+    "pnpmStore": "H:\\citizens\\cache\\pnpm",
+    "yarnCache": "H:\\citizens\\cache\\yarn",
+    "netlifyCache": "H:\\citizens\\cache\\netlify",
+    "playwrightBrowsers": "H:\\citizens\\cache\\playwright",
+    "testCache": "H:\\citizens\\cache\\test"
+  },
+  "notes": [
+    "All intentional project tool caches resolve under H:\\citizens.",
+    "Host identity paths such as USERPROFILE may remain on C: and are not project write targets.",
+    "This file contains no secrets."
+  ]
+}

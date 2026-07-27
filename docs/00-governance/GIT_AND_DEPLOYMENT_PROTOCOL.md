@@ -1,109 +1,170 @@
 # Git and Deployment Protocol
 
-**Project:** Citizens  
-**Document status:** Binding  
-**Related ADR:** `docs/17-decisions/ADR-013-git-and-netlify-deployment.md` (placeholder until Phase 5 detail)  
+**Project:** Citizens / Citizens United Arkansas Initiative
+**Document status:** Binding
+**Canonical root:** `H:\citizens`
+**Related:** `CURSOR_RETURN_PROTOCOL.md`, `FAILURE_AND_RECOVERY_PROTOCOL.md`, `docs/14-deployment/`
+
+```text
+DOCUMENTATION GATE: CLOSED
+APPLICATION IMPLEMENTATION: NOT AUTHORIZED
+```
 
 ---
 
-## Deployment authority
+## Purpose
+
+GitHub is the canonical remote. Netlify deploys from GitHub. Burt validates, commits, and pushes after every successful interaction. Steve is not asked to run routine Git or deploy commands.
+
+## Canonical deployment path
+
+```text
+Burt changes
+  → validates
+  → commits
+  → pushes to GitHub
+  → Netlify triggers (when connected)
+  → Burt verifies deploy evidence
+```
 
 ```text
 H:\citizens
       ↓
 Git commit
       ↓
-GitHub repository
+GitHub repository (canonical remote)
       ↓
 Netlify automatic deploy
       ↓
-Public or preview deployment
+Preview or production deployment
 ```
 
-Normal deployment must **not** depend on local manual Netlify deploy commands.
+Normal deployment must **not** depend on local manual Netlify deploy commands as the primary path.
 
-## Branch strategy (launch baseline)
+---
 
-| Branch | Purpose |
+## Branch rules
+
+| Branch | Role |
 |---|---|
-| `main` | Production candidate / production |
-| Feature or fix branches | Optional for larger slices; default launch workflow may commit to `main` while documentation gate is closed and early foundation work is underway |
+| `main` | Production branch unless later amended by approved change control |
+| Feature / fix branches | Optional for larger slices; early documentation phases may commit to `main` when that matches the active instruction |
 
-Branch protections and PR requirements will be finalized in Phase 5 / `docs/14-deployment/GITHUB_SETUP.md`. Until then, Burt must still commit cleanly and push only validated work.
+---
 
-## Commit standards
+## Commit and push cadence
 
-- Commit only approved project changes under `H:\citizens`.
-- Never commit secrets (`.env`, credentials, private keys).
-- Prefer concise messages focused on why the change exists.
-- Update `PROJECT_STATUS.md` and `CHANGELOG.md` in the same interaction when material work lands.
-- Do not amend commits unless Steve explicitly authorizes and Git safety rules allow it.
+After every **successful** Burt interaction:
 
-## Push-after-every-interaction rule
-
-At the end of every **successful** Burt interaction:
-
-1. Review changed files.
-2. Run required validation.
-3. Update project status documentation.
+1. Review changed files under `H:\citizens`.
+2. Run required validations for the slice.
+3. Update `PROJECT_STATUS.md` / `CHANGELOG.md` when material work landed.
 4. Commit all approved project changes.
-5. Push the commit to GitHub (when remote is connected).
-6. Confirm the remote branch is current.
-7. Confirm that the push triggered the connected Netlify deployment (when Netlify is connected).
-8. Report the commit hash and deployment status.
+5. Push to GitHub when the remote exists.
+6. Confirm remote branch state.
+7. Confirm Netlify trigger/result **only when Netlify is connected**.
+8. Report commit hash and deployment status in BUILD RETURN.
 
-No interaction should end with undocumented or uncommitted approved work.
+No successful interaction should end with undocumented or uncommitted approved work.
 
-## If validation fails
+---
 
-- Burt must attempt remediation.
-- Burt must not push knowingly broken production work.
-- Burt must report the specific blocker.
-- Documentation-only recovery commits may be made when appropriate.
+## Commit message pattern
+
+```text
+citizens(<phase>): <concise description>
+```
+
+Examples:
+
+```text
+citizens(phase--1): establish governance and H-drive controls
+citizens(phase-0): create documentation foundation
+```
+
+Messages focus on why the change exists and stay concise.
+
+---
+
+## Required validations before commit
+
+Before committing material work, Burt runs the validations required by the active slice and standing protocols. For Phase -1 governance work, that includes governance validation and H-drive verification scripts when present:
+
+- `scripts\validate-governance.ps1`
+- `scripts\verify-h-drive-only.ps1`
+
+Later phases add lint, unit/integration/e2e, accessibility, and deploy checks as those requirements are documented and authorized.
+
+### Failed tests / failed validation
+
+1. Attempt remediation within scope.
+2. Do **not** push knowingly broken production work.
+3. Documentation-only recovery commits may restore truthful status.
+4. Report the failure with evidence.
+
+### Failed deploys
+
+1. Capture deploy failure evidence (log summary, commit hash, site identity when known).
+2. Remediate in the repository.
+3. Re-validate.
+4. Commit and push the fix.
+5. Verify the new deploy.
+6. Report status honestly.
+
+---
 
 ## Preview versus production
 
 | Context | Behavior |
 |---|---|
 | Pull request / non-production branch | Netlify Deploy Preview (when configured) |
-| `main` (or designated production branch) | Production deploy (when configured) |
+| `main` (production branch) | Production deploy (when configured) |
 
-Exact Netlify site settings are defined in `docs/14-deployment/NETLIFY_SETUP.md` (Phase 0/5).
+Exact site settings are documented under `docs/14-deployment/` as that planning lands.
 
-## Rollback rules
+---
+
+## Rollback
 
 1. Prefer revert commits on GitHub so Netlify redeploys a known-good state.
-2. Document the rollback reason in `CHANGELOG.md` and `PROJECT_STATUS.md`.
+2. Document rollback reason in `CHANGELOG.md` and `PROJECT_STATUS.md`.
 3. Do not rely on undocumented local-only fixes as the production recovery path.
 
-## Failed-deploy response
+---
 
-1. Capture deploy failure evidence (build log summary, commit hash, site name).
-2. Remediate in the repository.
-3. Re-validate.
-4. Commit and push the fix.
-5. Confirm the new deploy.
-6. Report status in the structured return.
+## Secrets and history safety
 
-## Deployment evidence required in every return
+- **No secrets in Git** (`.env` values, tokens, private keys, credential files).
+- **No force push** without Steve’s explicit approval.
+- **No destructive history rewrite** without Steve’s explicit approval.
+- Do not amend commits except where Steve explicitly authorizes and Git safety rules allow.
 
-See `docs/14-deployment/DEPLOYMENT_RETURN_FORMAT.md`.
+---
 
-Minimum deploy-related fields:
+## Honesty rules for remotes
 
-- Commit message
-- Commit hash
-- GitHub push status
-- Netlify deploy status
-- Deployment URL (if available)
-- Known issues
+- If GitHub is not connected, say remote missing / not connected. Keep local commits.
+- If Netlify is not connected, say Netlify not connected.
+- **Do not falsely report Netlify success before Netlify is connected.**
+- Absence of Netlify during early governance slices is reported accurately and is not disguised as deploy success.
 
-## Steve actions required for GitHub / Netlify
+---
 
-Burt prepares the repository and documentation. Steve must:
+## Steve account-level actions
 
-1. Create or connect the GitHub repository when requested.
-2. Create or connect the Netlify site when requested.
-3. Provide any account tokens that cannot be generated locally.
+Burt prepares the repository and documentation. Steve may be asked to:
 
-Until those connections exist, Burt initializes Git locally, commits, and reports “remote not connected” / “Netlify not connected” clearly.
+1. Create or connect the GitHub repository.
+2. Create or connect the Netlify site.
+3. Provide account tokens that cannot be generated locally.
+
+Until connected, Burt initializes/uses local Git, commits, and reports remote/deploy status truthfully. Steve is not asked to run routine `git` or Netlify CLI commands.
+
+---
+
+## Footer
+
+```text
+DOCUMENTATION GATE: CLOSED
+APPLICATION IMPLEMENTATION: NOT AUTHORIZED
+```

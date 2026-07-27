@@ -1,28 +1,39 @@
-# Decision Records Index
+# Architecture Decision Records
 
-Architecture Decision Records (ADRs) for Citizens live in this directory.
+**Project:** Citizens / Citizens United Arkansas Initiative
+**Folder:** `docs/17-decisions/`
 
-## Initial decisions (planned)
+```text
+DOCUMENTATION GATE: CLOSED
+APPLICATION IMPLEMENTATION: NOT AUTHORIZED
+```
 
-| ADR | Title | Status |
-|---|---|---|
-| ADR-001 | Project root and H-drive-only policy | Accepted (Phase -1) |
-| ADR-002 | Framework selection | Pending |
-| ADR-003 | Database provider | Pending |
-| ADR-004 | Data-access layer | Pending |
-| ADR-005 | Authentication provider | Pending |
-| ADR-006 | Form architecture | Pending |
-| ADR-007 | Email provider | Pending |
-| ADR-008 | Text-message posture | Pending |
-| ADR-009 | Analytics provider | Pending |
-| ADR-010 | Citation model | Pending |
-| ADR-011 | Admin scope | Pending |
-| ADR-012 | Public county data | Pending |
-| ADR-013 | Git and Netlify deployment | Accepted baseline (Phase -1); details Phase 5 |
-| ADR-014 | Privacy and consent model | Pending |
-| ADR-015 | Future volunteer compatibility | Pending |
+## Purpose
 
-## Files
+This folder holds Architecture Decision Records (ADRs) for Citizens. ADRs capture significant choices—workspace rules, deployment model, stack, data, auth, forms, privacy, and related planning—so later phases inherit a clear, auditable decision trail.
 
-- `ADR-001-project-root-and-h-drive-only.md`
-- `ADR-013-git-and-netlify-deployment.md`
+ADRs do **not** authorize application implementation. They record decisions (or proposals) while the documentation gate remains closed. Accepted ADRs may constrain future design work; they do not open Phase 7+ product coding.
+
+## Status vocabulary
+
+| Status | Meaning |
+|---|---|
+| **Proposed** | Drafted for review; not yet binding. |
+| **Under Review** | Actively being evaluated by Ernie / Burt / Steve. |
+| **Accepted** | Binding for subsequent work unless superseded. |
+| **Superseded** | Replaced by a later ADR; retained for history. |
+| **Rejected** | Considered and declined; retained for history. |
+| **Deferred** | Intentionally postponed; not in launch-critical path. |
+
+## Index and template
+
+- Full catalog: [`ADR_INDEX.md`](./ADR_INDEX.md)
+- New ADR form: [`ADR_TEMPLATE.md`](./ADR_TEMPLATE.md)
+
+## Gate relationship
+
+```text
+DOCUMENTATION GATE: CLOSED
+```
+
+Decision records may be created and updated during Phase -1 and later documentation phases. Acceptance of an ADR does not pass the documentation gate and does not authorize frameworks, databases, forms implementation, or live product deploy.

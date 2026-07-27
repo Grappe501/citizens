@@ -1,116 +1,179 @@
 # H-Drive-Only Protocol
 
-**Project:** Citizens  
-**Approved root:** `H:\citizens`  
-**Document status:** Binding  
-**Related ADR:** `docs/17-decisions/ADR-001-project-root-and-h-drive-only.md`  
+**Project:** Citizens / Citizens United Arkansas Initiative
+**Document status:** Binding and enforceable
+**Canonical root:** `H:\citizens`
+**Related ADR:** `docs/17-decisions/` (H-drive-only workspace)
+**Related scripts:** `scripts\enter-citizens-workspace.ps1`, `scripts\verify-h-drive-only.ps1`
+
+```text
+DOCUMENTATION GATE: CLOSED
+APPLICATION IMPLEMENTATION: NOT AUTHORIZED
+```
 
 ---
 
-## Rule
+## Purpose
 
-Every project artifact must remain under:
+Keep every intentional Citizens artifact under one controllable root so temp files, caches, dependencies, logs, research, and build outputs do not scatter onto `C:\`. This protocol prevents **new project writes** outside the canonical root. It does **not** authorize system cleanup.
+
+## Hard statements
+
+```text
+No script may delete, move, or alter unrelated C-drive files.
+The protocol prevents new project writes; it does not authorize system cleanup.
+```
+
+---
+
+## Canonical root
 
 ```text
 H:\citizens
 ```
 
-Nothing associated with this project may intentionally write to:
+All intentional project artifacts belong under this root, including documentation, scripts, reports, research staging, Git metadata for this repo, caches, temp, logs, and—only after authorization—application sources and build outputs.
 
-```text
-C:\
-```
+## Forbidden locations for project work
 
-## Covered artifact types
+Burt must not intentionally place Citizens project artifacts in:
 
-- Source code
-- Documentation
-- Temporary files
-- Node modules
-- Package caches
-- Build artifacts
-- Framework caches
-- Netlify files
-- Test output
-- Browser automation files
-- Logs
-- Database files
-- Generated reports
-- Downloaded research
-- Git metadata
-- Cursor scratch files created for the project
+- `C:\` (any path) as a project root or cache/temp target
+- User profile project folders (for example under `C:\Users\<user>\` project copies)
+- `AppData` project caches configured by Burt for this work
+- Desktop
+- Downloads
+- System temp directories for project work (`C:\Windows\Temp`, user temp when used as the project TEMP without override)
+
+Host/IDE/OS processes may still write outside H: beyond Burt’s control. Those cases are **exceptions to document**, not permission to relocate the project.
+
+---
 
 ## Environment-variable strategy
 
-Burt must configure project-local or H-drive locations for:
+Before ordinary project tooling commands, Burt activates process-scoped overrides so child processes inherit project-local paths.
 
-| Concern | Project location |
+**Entry script:**
+
+```text
+H:\citizens\scripts\enter-citizens-workspace.ps1
+```
+
+Expected process-scoped concerns and project-local destinations:
+
+| Concern | Project-local path |
 |---|---|
-| TEMP / TMP / TMPDIR | `H:\citizens\temp` |
+| Working directory | `H:\citizens` |
+| TEMP | `H:\citizens\temp` |
+| TMP | `H:\citizens\temp` |
+| TMPDIR | `H:\citizens\temp` |
 | npm cache | `H:\citizens\cache\npm` |
 | pnpm store | `H:\citizens\cache\pnpm` |
 | yarn cache | `H:\citizens\cache\yarn` |
-| Netlify state | `H:\citizens\cache\netlify` |
-| Playwright browsers | `H:\citizens\cache\playwright` |
-| Next.js / framework caches | `H:\citizens\cache\next` (and related under `cache\`) |
-| Test caches / reports | `H:\citizens\cache\` / `H:\citizens\reports\` |
+| Playwright browsers / cache | `H:\citizens\cache\playwright` |
+| Netlify local state (where configurable) | `H:\citizens\cache\netlify` |
+| Test caches | `H:\citizens\cache\test` |
+| Framework caches (when used later) | under `H:\citizens\cache\` |
 | Logs | `H:\citizens\logs` |
+| Reports | `H:\citizens\reports` |
 
-## Repeatable wrapper
+Overrides are **process-scoped** via the entry script (and wrappers that call it). They are not a license to permanently reconfigure the entire machine or to purge unrelated user caches on `C:\`.
 
-Before ordinary project commands, Burt must activate:
+---
 
-```text
-H:\citizens\scripts\h-drive-env.ps1
-```
+## Project-local path expectations
 
-Or run commands through:
-
-```text
-H:\citizens\scripts\run-with-h-drive.ps1 <command>
-```
-
-## Validation
-
-Burt must run:
+### Temp
 
 ```text
-H:\citizens\scripts\validate-h-drive.ps1
+H:\citizens\temp
 ```
 
-The script writes:
+Use for transient files created by project scripts and tooling during Citizens work.
+
+### Caches
 
 ```text
-H:\citizens\reports\h-drive-compliance.md
+H:\citizens\cache\npm
+H:\citizens\cache\pnpm
+H:\citizens\cache\yarn
+H:\citizens\cache\netlify
+H:\citizens\cache\playwright
+H:\citizens\cache\test
 ```
 
-Every interaction return must include an H-drive compliance result.
+### Logs
 
-## Failure response
+```text
+H:\citizens\logs
+```
 
-If validation fails:
+### Build outputs (when implementation is authorized)
 
-1. Stop nonessential work that depends on the broken environment.
-2. Remediate path configuration.
-3. Re-run validation.
-4. Do not push knowingly broken production work.
-5. Report the specific blocker in the structured return.
+Build, dist, and framework output directories must live under `H:\citizens` (for example project-local `dist`, `.next`, or agreed build folders inside the repo). Creating those application trees remains **unauthorized** while the documentation gate is closed.
 
-## Known limitations
+---
 
-Some host tools (operating system, IDE, antivirus, or global runtimes installed outside this project) may write outside `H:\citizens` beyond Burt’s control. Burt must:
+## Audit via `verify-h-drive-only.ps1`
 
-- Never intentionally configure project tooling to use `C:\` caches or temp paths.
-- Prefer project-local configuration whenever a tool supports it.
-- Document unavoidable host-level exceptions in the compliance report.
+Burt runs:
 
-## Compliance report contents
+```text
+H:\citizens\scripts\verify-h-drive-only.ps1
+```
 
-Minimum fields:
+The verifier confirms workspace entry expectations and records compliance evidence under `H:\citizens\reports\` (including Phase -1 compliance reports and ongoing H-drive compliance reports).
+
+Every BUILD RETURN must include an H-drive compliance result (PASS/FAIL and exceptions).
+
+Minimum compliance evidence fields:
 
 - Status (PASS / FAIL)
 - Timestamp
 - Project root
 - Working directory
-- Key environment path values
+- Key environment path values (TEMP/TMP/caches as applicable)
 - Failures list (if any)
+- Documented unavoidable host/IDE exceptions (if any)
+
+---
+
+## Failure behavior
+
+If H-drive verification fails or accidental `C:\` project paths are detected:
+
+1. Stop nonessential commands that depend on the broken environment.
+2. Re-enter via `enter-citizens-workspace.ps1`.
+3. Correct project-local path configuration.
+4. Re-run `verify-h-drive-only.ps1`.
+5. Do **not** delete, move, or alter unrelated `C:\` files to “clean up.”
+6. Do not push knowingly broken production work.
+7. Report the blocker truthfully per `FAILURE_AND_RECOVERY_PROTOCOL.md` and `CURSOR_RETURN_PROTOCOL.md`.
+
+If `H:\` itself is unavailable, stop and report; do not relocate the project root to `C:\`.
+
+---
+
+## Allowed vs forbidden remediation
+
+| Allowed | Forbidden |
+|---|---|
+| Point Citizens tooling at `H:\citizens\...` | Deleting unrelated `C:\` caches or profile folders |
+| Creating missing project folders under H: | Moving foreign projects without Steve’s decision |
+| Documenting unavoidable IDE/OS writes | Treating cleanup of the PC as in-scope |
+| Fixing scripts that wrongly set TEMP to system paths | Silent continuation after FAIL |
+
+---
+
+## Relationship to Phase -1
+
+During Phase -1, H-drive controls and compliance reporting are required. Application directories remain unauthorized. Success means governance and workspace controls live on H:; it does not mean scrubbing the rest of the machine.
+
+---
+
+## Footer
+
+```text
+DOCUMENTATION GATE: CLOSED
+APPLICATION IMPLEMENTATION: NOT AUTHORIZED
+```

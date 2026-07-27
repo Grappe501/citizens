@@ -1,0 +1,29 @@
+{
+  "overallGate": "closed",
+  "implementationAuthorized": false,
+  "authorizationNote": "Only Steve, acting on an Ernie recommendation after a documented audit, may authorize implementation. Burt may not self-authorize.",
+  "domains": {
+    "governance": "ready_for_audit",
+    "research": "not_started",
+    "legalClaims": "not_started",
+    "content": "not_started",
+    "routes": "not_started",
+    "ux": "not_started",
+    "design": "not_started",
+    "data": "not_started",
+    "forms": "not_started",
+    "consent": "not_started",
+    "admin": "not_started",
+    "technicalArchitecture": "not_started",
+    "security": "not_started",
+    "privacy": "not_started",
+    "accessibility": "not_started",
+    "testing": "not_started",
+    "deployment": "not_started",
+    "launch": "not_started",
+    "futureExpansion": "not_started"
+  },
+  "requiredPassBanner": "DOCUMENTATION GATE: PASS\nIMPLEMENTATION: AUTHORIZED",
+  "currentBanner": "DOCUMENTATION GATE: CLOSED\nIMPLEMENTATION: NOT AUTHORIZED",
+  "updatedAt": "2026-07-27T15:25:00-05:00"
+}
