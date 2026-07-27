@@ -1,20 +1,49 @@
 # PROJECT STATUS
 
+<!-- BEGIN GENERATED: PROJECT_STATUS -->
+Project: Citizens
+Canonical root: H:\citizens
+Current phase: Phase 0 complete
+Current slice: CITIZENS-PHASE-0-MASTER-DOCUMENTATION-FOUNDATION-1.0
+Documentation gate: CLOSED
+Implementation authorization: NOT AUTHORIZED
+Next recommended slice: CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0
+Synced from machine-readable state on 2026-07-27 16:20:23 -05:00
+
+Progress bars:
+Governance               [##########] 100%
+Research                 [#---------] 10%
+Legal verification       [----------] 0%
+Content architecture     [##--------] 20%
+UX architecture          [##--------] 20%
+Visual design            [#---------] 10%
+Data architecture        [##--------] 20%
+Forms                    [##--------] 20%
+Admin planning           [##--------] 20%
+Technical architecture   [##--------] 20%
+Security and privacy     [##--------] 20%
+Accessibility            [##--------] 20%
+Testing                  [##--------] 20%
+Deployment               [##--------] 20%
+Implementation           [----------] 0%
+Launch readiness         [#---------] 10%
+<!-- END GENERATED: PROJECT_STATUS -->
+
 ```text
 Project: Citizens
 Canonical root: H:\citizens
-Current phase: Phase -1 complete
-Current slice: CITIZENS-PHASE-NEGATIVE-1-GOVERNANCE-AND-H-DRIVE-CONTROL-1.0
+Current phase: Phase 0 complete
+Current slice: CITIZENS-PHASE-0-MASTER-DOCUMENTATION-FOUNDATION-1.0
 Documentation gate: CLOSED
 Implementation authorization: NOT AUTHORIZED
-Git status: local repository on main; working tree clean after Phase -1 commit
+Git status: local repository on main
 GitHub remote: pending Steve account-level setup
-Netlify status: pending GitHub repository and site connection
-Last commit: 98e276b4a8e15b9e5db260852e395427aa8919b8
-Last successful validation: H-drive PASS; governance PASS; JSON PASS; PS syntax PASS (2026-07-27)
-Current blocker: GitHub remote not connected
-Next recommended slice: CITIZENS-PHASE-0-MASTER-DOCUMENTATION-FOUNDATION-1.0
-Next phase: Phase 0
+Netlify status: pending GitHub repository and site connection; public app deploy not applicable in Phase 0
+Last commit: pending Phase 0 commit hash
+Last successful validation: documentation foundation PASS; H-drive PASS; governance PASS; scope control PASS (2026-07-27)
+Current blocker: GitHub remote (does not block Phase 1 documentation research)
+Next recommended slice: CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0
+Next phase: Phase 1
 ```
 
 ```text
@@ -26,37 +55,37 @@ APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 
 ```text
 Governance               [##########] 100%
-Research                 [----------]   0%
+Research                 [#---------]  10%
 Legal verification       [----------]   0%
-Content architecture     [----------]   0%
-UX architecture          [----------]   0%
-Visual design            [----------]   0%
-Data architecture        [----------]   0%
-Forms                    [----------]   0%
-Admin planning           [----------]   0%
-Technical architecture   [#---------]  10%
-Security and privacy     [#---------]  10%
-Accessibility            [----------]   0%
-Testing                  [#---------]  10%
-Deployment               [#---------]  10%
+Content architecture     [##--------]  20%
+UX architecture          [##--------]  20%
+Visual design            [#---------]  10%
+Data architecture        [##--------]  20%
+Forms                    [##--------]  20%
+Admin planning           [##--------]  20%
+Technical architecture   [##--------]  20%
+Security and privacy     [##--------]  20%
+Accessibility            [##--------]  20%
+Testing                  [##--------]  20%
+Deployment               [##--------]  20%
 Implementation           [----------]   0%
-Launch readiness         [#---------]   5%
+Launch readiness         [#---------]  10%
 ```
 
 ## Evidence notes
 
-- Governance protocols, H-drive scripts, ADR/audit/handoff systems, and machine-readable `.project` JSON are in place.
-- Technical/security/testing/deployment bars reflect protocol scaffolding only, not product readiness.
-- No application implementation directories or packages exist.
+- Phase 0 establishes planning structure only; research and legal verification remain unstarted.
+- Percentages reflect planning specs present, not completed substantive research or implementation.
 
 ## Blockers
 
-1. Steve: create or connect the GitHub repository (account-level).
-2. Steve (later): connect Netlify to that repository.
+1. Steve: create or connect GitHub repository so Burt can push Phase -1 and Phase 0 commits.
+2. Steve (later): connect Netlify after GitHub exists.
 
 ## Related
 
-- `START_HERE.md`
-- `MASTER_BUILD_PLAN.md`
+- `PHASE_ROADMAP.md`
+- `BUILD_QUEUE.md`
+- `DOCUMENTATION_REGISTRY.md`
 - `docs/19-handoffs/CURRENT_THREAD_HANDOFF.md`
-- `reports/PHASE_NEGATIVE_1_COMPLETION_REPORT.md`
+

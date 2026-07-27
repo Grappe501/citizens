@@ -1,0 +1,199 @@
+{
+  "documentationGate": "CLOSED",
+  "implementationAuthorized": false,
+  "updatedAt": "2026-07-27T16:08:00-05:00",
+  "phases": [
+    {
+      "id": "phase--1",
+      "name": "Governance and Workspace Control",
+      "status": "COMPLETE",
+      "objective": "Establish the permanent operating system for the project: H-drive-only workspace, Ernie–Burt–Steve protocol, documentation gate, Git and deployment discipline, scope boundaries, and machine-readable project state—without building the website.",
+      "dependencies": [],
+      "sliceIds": [
+        "CITIZENS-PHASE-NEGATIVE-1-GOVERNANCE-AND-H-DRIVE-CONTROL-1.0"
+      ],
+      "gateEffect": "Documentation gate remains CLOSED; implementation remains NOT AUTHORIZED; H-drive compliance must PASS; no prohibited application paths."
+    },
+    {
+      "id": "phase-0",
+      "name": "Master Documentation Foundation",
+      "status": "COMPLETE",
+      "objective": "Create the complete Markdown planning control system—roadmaps, registries, domain planning specs, validators, and handoffs—so later research, content, UX, data, and technical work have canonical homes before any implementation.",
+      "dependencies": ["phase--1"],
+      "sliceIds": [
+        "CITIZENS-PHASE-0-MASTER-DOCUMENTATION-FOUNDATION-1.0"
+      ],
+      "gateEffect": "Gate remains CLOSED; implementation NOT AUTHORIZED; no application code or packages; Phase 1A listed as next ready after Phase 0 closure."
+    },
+    {
+      "id": "phase-1",
+      "name": "Legal and Research Foundation",
+      "status": "PLANNED",
+      "objective": "Build a citation-backed research and legal-claims system covering Citizens United, Arkansas pathways, Hawaii and Montana case studies, and reform-option framing—without publishing unverified public claims.",
+      "dependencies": ["phase-0"],
+      "sliceIds": [
+        "CITIZENS-PHASE-1A-CITIZENS-UNITED-PRIMARY-RESEARCH-1.0",
+        "CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0",
+        "CITIZENS-PHASE-1C-HAWAII-LEGISLATIVE-CASE-STUDY-1.0",
+        "CITIZENS-PHASE-1D-MONTANA-BALLOT-AND-LEGISLATIVE-CASE-STUDY-1.0",
+        "CITIZENS-PHASE-1E-FEDERAL-AND-STATE-REFORM-OPTIONS-1.0",
+        "CITIZENS-PHASE-1F-LEGAL-CLAIMS-REGISTER-AND-RESEARCH-AUDIT-1.0"
+      ],
+      "gateEffect": "Claims marked verified only with primary-source evidence; no page marked legally verified ahead of claims register; documentation gate stays CLOSED."
+    },
+    {
+      "id": "phase-2",
+      "name": "Messaging and Content Architecture",
+      "status": "PLANNED",
+      "objective": "Define every launch page family’s messaging, sections, citation needs, CTAs, FAQ/glossary, and legal-alignment rules in Markdown blueprints—still not final published HTML/app content.",
+      "dependencies": ["phase-1"],
+      "sliceIds": [
+        "CITIZENS-PHASE-2A-WHY-HOW-WHAT-AND-MOVEMENT-NARRATIVE-1.0",
+        "CITIZENS-PHASE-2B-LANDING-PAGE-CONTENT-BLUEPRINT-1.0",
+        "CITIZENS-PHASE-2C-DRILLDOWN-PAGE-CONTENT-MATRIX-1.0",
+        "CITIZENS-PHASE-2D-ACTION-AND-CTA-SYSTEM-1.0",
+        "CITIZENS-PHASE-2E-FAQ-GLOSSARY-AND-PLAIN-LANGUAGE-1.0",
+        "CITIZENS-PHASE-2F-CONTENT-LEGAL-ALIGNMENT-AUDIT-1.0"
+      ],
+      "gateEffect": "Every launch page family has blueprint status beyond not_started where in scope; legal-risk claims linked to claim IDs; gate stays CLOSED."
+    },
+    {
+      "id": "phase-3",
+      "name": "Information Architecture and User Experience",
+      "status": "PLANNED",
+      "objective": "Produce the canonical sitemap/route map, journeys, mobile-first wireframe system, navigation/search/drilldown patterns, and county-network experience—still documentation and wireframes, not app routes.",
+      "dependencies": ["phase-2"],
+      "sliceIds": [
+        "CITIZENS-PHASE-3A-CANONICAL-SITEMAP-AND-ROUTE-MAP-1.0",
+        "CITIZENS-PHASE-3B-USER-JOURNEYS-AND-CONVERSION-FLOWS-1.0",
+        "CITIZENS-PHASE-3C-MOBILE-FIRST-WIREFRAME-SYSTEM-1.0",
+        "CITIZENS-PHASE-3D-NAVIGATION-SEARCH-AND-DRILLDOWN-PATTERNS-1.0",
+        "CITIZENS-PHASE-3E-COUNTY-NETWORK-EXPERIENCE-1.0",
+        "CITIZENS-PHASE-3F-UX-COMPLETENESS-AUDIT-1.0"
+      ],
+      "gateEffect": "Provisional label removed only when Phase 3A accepts canonical map; mobile-first requirements reflected; gate stays CLOSED; no app routes."
+    },
+    {
+      "id": "phase-4",
+      "name": "Visual Design and Component Architecture",
+      "status": "PLANNED",
+      "objective": "Define visual direction, tokens, component inventory/states, trust/citation display patterns, and responsive/a11y design behavior in documentation—not production CSS/component libraries.",
+      "dependencies": ["phase-3"],
+      "sliceIds": [
+        "CITIZENS-PHASE-4A-VISUAL-DIRECTION-AND-BRAND-FOUNDATION-1.0",
+        "CITIZENS-PHASE-4B-DESIGN-TOKENS-AND-TYPOGRAPHY-1.0",
+        "CITIZENS-PHASE-4C-COMPONENT-INVENTORY-AND-STATES-1.0",
+        "CITIZENS-PHASE-4D-TRUST-CITATION-AND-LEGAL-DISPLAY-PATTERNS-1.0",
+        "CITIZENS-PHASE-4E-RESPONSIVE-AND-ACCESSIBILITY-DESIGN-1.0",
+        "CITIZENS-PHASE-4F-DESIGN-SYSTEM-AUDIT-1.0"
+      ],
+      "gateEffect": "Components mapped to UX surfaces; citation/legal display patterns mandatory for legal pages; no UI kit installs; gate stays CLOSED."
+    },
+    {
+      "id": "phase-5",
+      "name": "Data, Forms, Privacy, and Administration",
+      "status": "PLANNED",
+      "objective": "Specify person-centric data model, pledge/consent/action entities, form field specs, privacy/retention/security rules, launch admin console scope, and future volunteer compatibility—without creating databases or live forms.",
+      "dependencies": ["phase-4"],
+      "sliceIds": [
+        "CITIZENS-PHASE-5A-CANONICAL-PEOPLE-AND-ROLE-DATA-MODEL-1.0",
+        "CITIZENS-PHASE-5B-PLEDGE-CONSENT-AND-ACTION-DATA-MODEL-1.0",
+        "CITIZENS-PHASE-5C-FORM-MASTER-SPECIFICATIONS-1.0",
+        "CITIZENS-PHASE-5D-PRIVACY-SECURITY-AND-DATA-RETENTION-1.0",
+        "CITIZENS-PHASE-5E-LAUNCH-ADMIN-CONSOLE-SPECIFICATION-1.0",
+        "CITIZENS-PHASE-5F-FUTURE-VOLUNTEER-COMPATIBILITY-AUDIT-1.0"
+      ],
+      "gateEffect": "Launch forms specified with non-preselected consent; no full CRM as launch-required; no databases or live forms; gate stays CLOSED."
+    },
+    {
+      "id": "phase-6",
+      "name": "Technical and Deployment Architecture",
+      "status": "PLANNED",
+      "objective": "Decide and document stack/architecture (when authorized to decide), GitHub→Netlify environment model, auth/admin boundary, testing/observability, and performance/SEO/analytics posture—still plans and ADRs, not installed apps.",
+      "dependencies": ["phase-5"],
+      "sliceIds": [
+        "CITIZENS-PHASE-6A-STACK-AND-ARCHITECTURE-DECISIONS-1.0",
+        "CITIZENS-PHASE-6B-GITHUB-NETLIFY-AND-ENVIRONMENT-MODEL-1.0",
+        "CITIZENS-PHASE-6C-AUTHENTICATION-SECURITY-AND-ADMIN-BOUNDARY-1.0",
+        "CITIZENS-PHASE-6D-TESTING-OBSERVABILITY-AND-ERROR-HANDLING-1.0",
+        "CITIZENS-PHASE-6E-PERFORMANCE-SEO-AND-ANALYTICS-1.0",
+        "CITIZENS-PHASE-6F-TECHNICAL-READINESS-AUDIT-1.0"
+      ],
+      "gateEffect": "Technical docs sufficient for Phase 7 gate audits; no package installs under scaffolding guise; gate stays CLOSED."
+    },
+    {
+      "id": "phase-7",
+      "name": "Documentation Gate Audit",
+      "status": "PLANNED",
+      "objective": "Audit the full Markdown blueprint for completeness, legal-research readiness, content coverage, IA/UX, forms/consent, data model, security/privacy, accessibility, deployment, H-drive compliance, scope control, and launch criteria.",
+      "dependencies": ["phase-6"],
+      "sliceIds": [
+        "CITIZENS-PHASE-7-DOCUMENTATION-GATE-AUDIT-1.0"
+      ],
+      "gateEffect": "Implementation remains prohibited until PASS and Steve authorization; no code authorized before Phase 7 passes."
+    },
+    {
+      "id": "phase-8",
+      "name": "Application Foundation",
+      "status": "RESERVED",
+      "objective": "After authorization, create the technical application foundation (framework project, baseline config, environments) strictly per accepted architecture docs.",
+      "dependencies": ["phase-7"],
+      "sliceIds": [],
+      "gateEffect": "Requires documentation gate PASS and implementationAuthorized true; limited to foundation scope only."
+    },
+    {
+      "id": "phase-9",
+      "name": "Public Educational Experience",
+      "status": "RESERVED",
+      "objective": "Implement landing, educational drilldowns, state case studies, Arkansas process pages, research library surfaces, and county network presentation per approved content and UX.",
+      "dependencies": ["phase-8"],
+      "sliceIds": [],
+      "gateEffect": "Only verified or explicitly qualified claims rendered; routes match canonical sitemap; gate must already be OPEN with Steve authorization."
+    },
+    {
+      "id": "phase-10",
+      "name": "Organizing Intake",
+      "status": "RESERVED",
+      "objective": "Implement pledge, volunteer, leadership, town-hall, and legislative-action intake per form specs and consent rules.",
+      "dependencies": ["phase-9"],
+      "sliceIds": [],
+      "gateEffect": "Pledge not presented as petition signature; consent recorded with purpose clarity; implementation only after gate PASS."
+    },
+    {
+      "id": "phase-11",
+      "name": "Basic Administrative Review",
+      "status": "RESERVED",
+      "objective": "Implement secure basic record review, filtering, county coverage views, and exports within launch admin scope only.",
+      "dependencies": ["phase-10"],
+      "sliceIds": [],
+      "gateEffect": "Admin not publicly reachable; least-privilege roles enforced; no CRM expansion under launch scope."
+    },
+    {
+      "id": "phase-12",
+      "name": "Launch Hardening",
+      "status": "RESERVED",
+      "objective": "Hardening pass: content/legal spot checks, accessibility, security, mobile, performance, and deployment verification before production cutover.",
+      "dependencies": ["phase-11"],
+      "sliceIds": [],
+      "gateEffect": "Critical defects closed or explicitly accepted by Steve; legal verification gate status recorded; no large new features under hardening."
+    },
+    {
+      "id": "phase-13",
+      "name": "Production Launch",
+      "status": "RESERVED",
+      "objective": "Deploy production, verify, document the launch baseline, and freeze the launch configuration set.",
+      "dependencies": ["phase-12"],
+      "sliceIds": [],
+      "gateEffect": "Launch checklist complete or waived with Steve record; production smoke and rollback operable."
+    },
+    {
+      "id": "phase-14",
+      "name": "Post-Launch Review",
+      "status": "RESERVED",
+      "objective": "Observe errors, feedback, form completion, and priorities; plan next authorized work without immediately expanding into the full volunteer-management platform.",
+      "dependencies": ["phase-13"],
+      "sliceIds": [],
+      "gateEffect": "Observation does not itself authorize CRM build; changes follow change-control protocol."
+    }
+  ]
+}

@@ -1,0 +1,3167 @@
+{
+  "documentationGate": "CLOSED",
+  "implementationAuthorized": false,
+  "updatedAt": "2026-07-27T16:08:00-05:00",
+  "documents": [
+    {
+      "id": "DOC-ROOT-001",
+      "path": "START_HERE.md",
+      "domain": "root",
+      "purpose": "Operator entry and reading order",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Governance set"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ROOT-002",
+      "path": "README.md",
+      "domain": "root",
+      "purpose": "Repository orientation",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "START_HERE"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ROOT-003",
+      "path": "MASTER_BUILD_PLAN.md",
+      "domain": "root",
+      "purpose": "Governing build outline",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Charter",
+        "gate"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-ROOT-004",
+      "path": "PROJECT_STATUS.md",
+      "domain": "root",
+      "purpose": "Live phase/slice/progress",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "BUILD_STATE"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ROOT-005",
+      "path": "CHANGELOG.md",
+      "domain": "root",
+      "purpose": "Chronological change log",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Commits"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ROOT-006",
+      "path": "PHASE_ROADMAP.md",
+      "domain": "root",
+      "purpose": "Phase −1–14 roadmap and slice map",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "MASTER_BUILD_PLAN"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ROOT-007",
+      "path": "DOCUMENTATION_REGISTRY.md",
+      "domain": "root",
+      "purpose": "This inventory",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "All domains"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ROOT-008",
+      "path": "BUILD_QUEUE.md",
+      "domain": "root",
+      "purpose": "Active/next/queued slices",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "PHASE_ROADMAP"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ROOT-009",
+      "path": "DECISION_REGISTER.md",
+      "domain": "root",
+      "purpose": "ADR-001–024 tracker",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "docs/17-decisions"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ROOT-010",
+      "path": "DEPENDENCY_REGISTER.md",
+      "domain": "root",
+      "purpose": "Planning dependencies",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Roadmap",
+        "research"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ROOT-011",
+      "path": "RISK_REGISTER.md",
+      "domain": "root",
+      "purpose": "Risk log",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Scope",
+        "legal"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ROOT-012",
+      "path": "OPEN_QUESTIONS.md",
+      "domain": "root",
+      "purpose": "Open question backlog",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Steve/legal/tech"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ROOT-013",
+      "path": "CONTENT_STATUS.md",
+      "domain": "root",
+      "purpose": "Page-family content dashboard",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Research",
+        "content matrix"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ROOT-014",
+      "path": "RESEARCH_STATUS.md",
+      "domain": "root",
+      "purpose": "Phase 1 research dashboard",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Research specs"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ROOT-015",
+      "path": "LAUNCH_READINESS.md",
+      "domain": "root",
+      "purpose": "Launch readiness percentages",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "All domains"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-GOV-000",
+      "path": "docs/00-governance/README.md",
+      "domain": "governance",
+      "purpose": "Governance folder index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-GOV-001",
+      "path": "docs/00-governance/PROJECT_CHARTER.md",
+      "domain": "governance",
+      "purpose": "Mission, audience, authority",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Steve direction"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-GOV-002",
+      "path": "docs/00-governance/DOCUMENTATION_GATE.md",
+      "domain": "governance",
+      "purpose": "Pre-code gate rules and audits",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Charter"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-GOV-003",
+      "path": "docs/00-governance/H_DRIVE_ONLY_PROTOCOL.md",
+      "domain": "governance",
+      "purpose": "H-drive-only operating rules",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "ADR-001"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-GOV-004",
+      "path": "docs/00-governance/ERNIE_BURT_STEVE_PROTOCOL.md",
+      "domain": "governance",
+      "purpose": "Roles and handoff rules",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Charter"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-GOV-005",
+      "path": "docs/00-governance/SCOPE_BOUNDARIES.md",
+      "domain": "governance",
+      "purpose": "Launch vs deferred scope",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Charter"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-GOV-006",
+      "path": "docs/00-governance/GIT_AND_DEPLOYMENT_PROTOCOL.md",
+      "domain": "governance",
+      "purpose": "Git and deploy discipline",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "ADR-002"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-GOV-007",
+      "path": "docs/00-governance/SOURCE_OF_TRUTH_HIERARCHY.md",
+      "domain": "governance",
+      "purpose": "Document precedence",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Gate"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-GOV-008",
+      "path": "docs/00-governance/CHANGE_CONTROL_PROTOCOL.md",
+      "domain": "governance",
+      "purpose": "How scope/decisions change",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Ernie/Burt/Steve"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-GOV-009",
+      "path": "docs/00-governance/CURSOR_RETURN_PROTOCOL.md",
+      "domain": "governance",
+      "purpose": "Burt return format",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Ernie/Burt protocol"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-GOV-010",
+      "path": "docs/00-governance/DEFINITION_OF_DONE.md",
+      "domain": "governance",
+      "purpose": "Done criteria by work type",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Gate"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-GOV-011",
+      "path": "docs/00-governance/FAILURE_AND_RECOVERY_PROTOCOL.md",
+      "domain": "governance",
+      "purpose": "Failure handling",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Git protocol"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-VIS-000",
+      "path": "docs/01-vision/README.md",
+      "domain": "vision",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-VIS-001",
+      "path": "docs/01-vision/WHY_HOW_WHAT.md",
+      "domain": "vision",
+      "purpose": "Why/How/What planning narrative",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Charter"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-VIS-002",
+      "path": "docs/01-vision/MOVEMENT_NARRATIVE.md",
+      "domain": "vision",
+      "purpose": "Movement story constraints",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Guardrails"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-VIS-003",
+      "path": "docs/01-vision/AUDIENCE_PROFILES.md",
+      "domain": "vision",
+      "purpose": "Audience segments",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Charter"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-VIS-004",
+      "path": "docs/01-vision/MESSAGE_GUARDRAILS.md",
+      "domain": "vision",
+      "purpose": "Anti-misstatement messaging rules",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Legal risks"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-VIS-005",
+      "path": "docs/01-vision/SUCCESS_METRICS.md",
+      "domain": "vision",
+      "purpose": "Success metrics (non-vanity)",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Trust commitments"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-VIS-006",
+      "path": "docs/01-vision/PUBLIC_TRUST_COMMITMENTS.md",
+      "domain": "vision",
+      "purpose": "Public trust promises",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Scope"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-RES-000",
+      "path": "docs/02-research/README.md",
+      "domain": "research",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-RES-001",
+      "path": "docs/02-research/MASTER_RESEARCH_PLAN.md",
+      "domain": "research",
+      "purpose": "Overall research plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Phase roadmap"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-RES-002",
+      "path": "docs/02-research/SOURCE_HIERARCHY.md",
+      "domain": "research",
+      "purpose": "Primary vs secondary authority",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Citation standard"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-RES-003",
+      "path": "docs/02-research/LEGAL_CLAIMS_REGISTER_SPEC.md",
+      "domain": "research",
+      "purpose": "Claims register structure",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Source hierarchy"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-RES-004",
+      "path": "docs/02-research/CITATION_STANDARD.md",
+      "domain": "research",
+      "purpose": "How citations must be recorded",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Source hierarchy"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-RES-005",
+      "path": "docs/02-research/ARKANSAS_LAW_VERIFICATION_CHECKLIST.md",
+      "domain": "research",
+      "purpose": "Arkansas verification checklist",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "DEP-001"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-RES-006",
+      "path": "docs/02-research/HAWAII_CASE_STUDY_RESEARCH_SPEC.md",
+      "domain": "research",
+      "purpose": "Hawaii research spec",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "DEP-003"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-RES-007",
+      "path": "docs/02-research/MONTANA_CASE_STUDY_RESEARCH_SPEC.md",
+      "domain": "research",
+      "purpose": "Montana research spec",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "DEP-004"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-RES-008",
+      "path": "docs/02-research/CITIZENS_UNITED_RESEARCH_SPEC.md",
+      "domain": "research",
+      "purpose": "CU primary research spec",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "1A slice"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-RES-009",
+      "path": "docs/02-research/RESEARCH_COMPLETION_STANDARD.md",
+      "domain": "research",
+      "purpose": "Definition of research done",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Claims spec"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-RES-010",
+      "path": "research/README.md",
+      "domain": "research",
+      "purpose": "Research tree orientation",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-RES-011",
+      "path": "research/primary-sources/README.md",
+      "domain": "research",
+      "purpose": "Primary source staging",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Source hierarchy"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-RES-012",
+      "path": "research/secondary-sources/README.md",
+      "domain": "research",
+      "purpose": "Secondary source staging",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Source hierarchy"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-RES-013",
+      "path": "research/federal/README.md",
+      "domain": "research",
+      "purpose": "Federal research folder",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "1A/1E"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-RES-014",
+      "path": "research/arkansas/README.md",
+      "domain": "research",
+      "purpose": "Arkansas research folder",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "1B"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-RES-015",
+      "path": "research/hawaii/README.md",
+      "domain": "research",
+      "purpose": "Hawaii research folder",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "1C"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-RES-016",
+      "path": "research/montana/README.md",
+      "domain": "research",
+      "purpose": "Montana research folder",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "1D"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-RES-017",
+      "path": "research/citation-ledger/README.md",
+      "domain": "research",
+      "purpose": "Citation ledger staging",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Citation standard"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-CNT-000",
+      "path": "docs/03-content/README.md",
+      "domain": "content",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-CNT-001",
+      "path": "docs/03-content/MASTER_CONTENT_MATRIX_SPEC.md",
+      "domain": "content",
+      "purpose": "Content matrix specification",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Research claims"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-CNT-002",
+      "path": "docs/03-content/LANDING_PAGE_BLUEPRINT.md",
+      "domain": "content",
+      "purpose": "Landing blueprint",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Vision",
+        "CTAs"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-CNT-003",
+      "path": "docs/03-content/DRILLDOWN_PAGE_TEMPLATE.md",
+      "domain": "content",
+      "purpose": "Drilldown page template",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Matrix"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-CNT-004",
+      "path": "docs/03-content/CTA_LIBRARY_PLAN.md",
+      "domain": "content",
+      "purpose": "CTA library plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Forms plan"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-CNT-005",
+      "path": "docs/03-content/PLAIN_LANGUAGE_STANDARD.md",
+      "domain": "content",
+      "purpose": "Plain-language rules",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "A11y"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-CNT-006",
+      "path": "docs/03-content/FAQ_AND_GLOSSARY_PLAN.md",
+      "domain": "content",
+      "purpose": "FAQ and glossary plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Research terms"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-CNT-007",
+      "path": "docs/03-content/CONTENT_REVIEW_WORKFLOW.md",
+      "domain": "content",
+      "purpose": "Content review workflow",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Legal alignment"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-IA-000",
+      "path": "docs/04-information-architecture/README.md",
+      "domain": "ia",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-IA-001",
+      "path": "docs/04-information-architecture/PROVISIONAL_SITE_MAP.md",
+      "domain": "ia",
+      "purpose": "Provisional sitemap (until Phase 3)",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Content families"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-IA-002",
+      "path": "docs/04-information-architecture/NAVIGATION_MODEL.md",
+      "domain": "ia",
+      "purpose": "Navigation model",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Sitemap"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-IA-003",
+      "path": "docs/04-information-architecture/DRILLDOWN_PATTERN.md",
+      "domain": "ia",
+      "purpose": "Drilldown IA pattern",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Content template"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-IA-004",
+      "path": "docs/04-information-architecture/URL_STANDARD.md",
+      "domain": "ia",
+      "purpose": "URL naming standard",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Sitemap"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-IA-005",
+      "path": "docs/04-information-architecture/RELATED_CONTENT_MODEL.md",
+      "domain": "ia",
+      "purpose": "Related-content linking",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Matrix"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-IA-006",
+      "path": "docs/04-information-architecture/SEARCH_AND_DISCOVERY_PLAN.md",
+      "domain": "ia",
+      "purpose": "Search/discovery plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-019"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-UX-000",
+      "path": "docs/05-user-experience/README.md",
+      "domain": "ux",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-UX-001",
+      "path": "docs/05-user-experience/USER_JOURNEYS.md",
+      "domain": "ux",
+      "purpose": "Primary user journeys",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Audience profiles"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-UX-002",
+      "path": "docs/05-user-experience/MOBILE_FIRST_REQUIREMENTS.md",
+      "domain": "ux",
+      "purpose": "Mobile-first requirements",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "A11y"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-UX-003",
+      "path": "docs/05-user-experience/FORM_EXPERIENCE.md",
+      "domain": "ux",
+      "purpose": "Form UX rules",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Form specs"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-UX-004",
+      "path": "docs/05-user-experience/CONVERSION_WITHOUT_MANIPULATION.md",
+      "domain": "ux",
+      "purpose": "Ethical conversion rules",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Trust commitments"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-UX-005",
+      "path": "docs/05-user-experience/ERROR_AND_CONFIRMATION_EXPERIENCE.md",
+      "domain": "ux",
+      "purpose": "Error and confirmation UX",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Forms"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-UX-006",
+      "path": "docs/05-user-experience/COUNTY_NETWORK_EXPERIENCE.md",
+      "domain": "ux",
+      "purpose": "County network UX",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-013"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DES-000",
+      "path": "docs/06-design-system/README.md",
+      "domain": "design",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-DES-001",
+      "path": "docs/06-design-system/VISUAL_DIRECTION.md",
+      "domain": "design",
+      "purpose": "Visual direction",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Brand questions"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DES-002",
+      "path": "docs/06-design-system/DESIGN_TOKEN_PLAN.md",
+      "domain": "design",
+      "purpose": "Token plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Visual direction"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DES-003",
+      "path": "docs/06-design-system/COMPONENT_INVENTORY.md",
+      "domain": "design",
+      "purpose": "Component inventory",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "UX wireframes"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DES-004",
+      "path": "docs/06-design-system/COMPONENT_STATE_MATRIX.md",
+      "domain": "design",
+      "purpose": "Component states",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Inventory"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DES-005",
+      "path": "docs/06-design-system/TRUST_PATTERN_LIBRARY.md",
+      "domain": "design",
+      "purpose": "Trust/citation display patterns",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Citation model"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DES-006",
+      "path": "docs/06-design-system/RESPONSIVE_DESIGN_REQUIREMENTS.md",
+      "domain": "design",
+      "purpose": "Responsive requirements",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Mobile-first"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DATA-000",
+      "path": "docs/07-data/README.md",
+      "domain": "data",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-DATA-001",
+      "path": "docs/07-data/DATA_STRATEGY.md",
+      "domain": "data",
+      "purpose": "Data strategy",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Scope"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DATA-002",
+      "path": "docs/07-data/CONCEPTUAL_ENTITY_MODEL.md",
+      "domain": "data",
+      "purpose": "Conceptual entities",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Strategy"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DATA-003",
+      "path": "docs/07-data/PERSON_IDENTITY_AND_DEDUPLICATION.md",
+      "domain": "data",
+      "purpose": "Identity and dedup",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Entity model"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DATA-004",
+      "path": "docs/07-data/COUNTY_AND_GEOGRAPHY_MODEL.md",
+      "domain": "data",
+      "purpose": "County/geography model",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Public/private boundary"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DATA-005",
+      "path": "docs/07-data/FUTURE_COMPATIBILITY.md",
+      "domain": "data",
+      "purpose": "Future volunteer compatibility",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Future expansion"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DATA-006",
+      "path": "docs/07-data/DATA_RETENTION_AND_DELETION.md",
+      "domain": "data",
+      "purpose": "Retention and deletion",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Privacy model"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DATA-007",
+      "path": "docs/07-data/PUBLIC_PRIVATE_DATA_BOUNDARY.md",
+      "domain": "data",
+      "purpose": "Public vs private data",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-013"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FORM-000",
+      "path": "docs/08-forms/README.md",
+      "domain": "forms",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-FORM-001",
+      "path": "docs/08-forms/FORM_MASTER_SPECIFICATION.md",
+      "domain": "forms",
+      "purpose": "Master form specification",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Privacy",
+        "UX"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FORM-002",
+      "path": "docs/08-forms/JOIN_NETWORK_FORM_SPEC.md",
+      "domain": "forms",
+      "purpose": "Join-network fields",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Master spec"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FORM-003",
+      "path": "docs/08-forms/PLEDGE_FORM_SPEC.md",
+      "domain": "forms",
+      "purpose": "Pledge form fields",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Pledge≠petition"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FORM-004",
+      "path": "docs/08-forms/VOLUNTEER_FORM_SPEC.md",
+      "domain": "forms",
+      "purpose": "Volunteer form fields",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Master spec"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FORM-005",
+      "path": "docs/08-forms/LEADERSHIP_FORM_SPEC.md",
+      "domain": "forms",
+      "purpose": "Leadership form fields",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "OQ-S-008"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FORM-006",
+      "path": "docs/08-forms/TOWN_HALL_FORM_SPEC.md",
+      "domain": "forms",
+      "purpose": "Town-hall interest fields",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "OQ-S-011"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FORM-007",
+      "path": "docs/08-forms/LEGISLATIVE_ACTION_REPORT_FORM_SPEC.md",
+      "domain": "forms",
+      "purpose": "Legislative action report fields",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Master spec"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FORM-008",
+      "path": "docs/08-forms/CONSENT_LANGUAGE_PLAN.md",
+      "domain": "forms",
+      "purpose": "Consent language plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "DEP-005"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FORM-009",
+      "path": "docs/08-forms/FORM_SECURITY_AND_SPAM_PLAN.md",
+      "domain": "forms",
+      "purpose": "Spam/abuse plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-022"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-ADM-000",
+      "path": "docs/09-admin/README.md",
+      "domain": "admin",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ADM-001",
+      "path": "docs/09-admin/LAUNCH_ADMIN_SCOPE.md",
+      "domain": "admin",
+      "purpose": "Launch admin scope only",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Scope boundaries"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-ADM-002",
+      "path": "docs/09-admin/ADMIN_USER_JOURNEYS.md",
+      "domain": "admin",
+      "purpose": "Admin journeys",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Launch scope"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-ADM-003",
+      "path": "docs/09-admin/ROLE_MODEL_PLAN.md",
+      "domain": "admin",
+      "purpose": "Roles/permissions plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-006"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-ADM-004",
+      "path": "docs/09-admin/RECORD_REVIEW_WORKFLOW.md",
+      "domain": "admin",
+      "purpose": "Intake review workflow",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Forms/data"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-ADM-005",
+      "path": "docs/09-admin/EXPORT_AND_DELETION_WORKFLOW.md",
+      "domain": "admin",
+      "purpose": "Export/deletion workflow",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-023"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-ADM-006",
+      "path": "docs/09-admin/FUTURE_VOLUNTEER_PLATFORM_BOUNDARY.md",
+      "domain": "admin",
+      "purpose": "Boundary vs future CRM",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Future expansion"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TECH-000",
+      "path": "docs/10-technical-architecture/README.md",
+      "domain": "technical",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-TECH-001",
+      "path": "docs/10-technical-architecture/STACK_DECISION_FRAMEWORK.md",
+      "domain": "technical",
+      "purpose": "How stack will be chosen",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-003+"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TECH-002",
+      "path": "docs/10-technical-architecture/SYSTEM_CONTEXT.md",
+      "domain": "technical",
+      "purpose": "System context diagram/narrative",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Data/forms"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TECH-003",
+      "path": "docs/10-technical-architecture/ENVIRONMENT_MODEL.md",
+      "domain": "technical",
+      "purpose": "Environments and promotion",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-002"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TECH-004",
+      "path": "docs/10-technical-architecture/ERROR_HANDLING.md",
+      "domain": "technical",
+      "purpose": "Error handling approach",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-018"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TECH-005",
+      "path": "docs/10-technical-architecture/ANALYTICS_PLAN.md",
+      "domain": "technical",
+      "purpose": "Analytics posture",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-010"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TECH-006",
+      "path": "docs/10-technical-architecture/CONTENT_STORAGE_PLAN.md",
+      "domain": "technical",
+      "purpose": "Content storage posture",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-020"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TECH-007",
+      "path": "docs/10-technical-architecture/INTEGRATION_BOUNDARIES.md",
+      "domain": "technical",
+      "purpose": "External integration boundaries",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Scope"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-SEC-000",
+      "path": "docs/11-security-privacy/README.md",
+      "domain": "security-privacy",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-SEC-001",
+      "path": "docs/11-security-privacy/THREAT_MODEL.md",
+      "domain": "security-privacy",
+      "purpose": "Threat model",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "System context"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-SEC-002",
+      "path": "docs/11-security-privacy/PRIVACY_MODEL.md",
+      "domain": "security-privacy",
+      "purpose": "Privacy model",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-014"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-SEC-003",
+      "path": "docs/11-security-privacy/PUBLIC_PRIVATE_DATA_BOUNDARY.md",
+      "domain": "security-privacy",
+      "purpose": "Security view of data boundary",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Data boundary"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-SEC-004",
+      "path": "docs/11-security-privacy/ADMIN_ACCESS_SECURITY.md",
+      "domain": "security-privacy",
+      "purpose": "Admin access security",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-006"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-SEC-005",
+      "path": "docs/11-security-privacy/CONSENT_AND_COMMUNICATION_RULES.md",
+      "domain": "security-privacy",
+      "purpose": "Consent and comms rules",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-009"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-SEC-006",
+      "path": "docs/11-security-privacy/INCIDENT_RESPONSE_PLAN.md",
+      "domain": "security-privacy",
+      "purpose": "Incident response",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Threat model"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-A11Y-000",
+      "path": "docs/12-accessibility/README.md",
+      "domain": "accessibility",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-A11Y-001",
+      "path": "docs/12-accessibility/ACCESSIBILITY_STANDARD.md",
+      "domain": "accessibility",
+      "purpose": "WCAG 2.2 AA standard",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Gate"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-A11Y-002",
+      "path": "docs/12-accessibility/CONTENT_ACCESSIBILITY_RULES.md",
+      "domain": "accessibility",
+      "purpose": "Content a11y rules",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Plain language"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-A11Y-003",
+      "path": "docs/12-accessibility/FORM_ACCESSIBILITY_RULES.md",
+      "domain": "accessibility",
+      "purpose": "Form a11y rules",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Form UX"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-A11Y-004",
+      "path": "docs/12-accessibility/MAP_AND_DATA_ALTERNATIVES.md",
+      "domain": "accessibility",
+      "purpose": "Non-visual alternatives for maps/data",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "County UX"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-A11Y-005",
+      "path": "docs/12-accessibility/ACCESSIBILITY_ACCEPTANCE_CHECKLIST.md",
+      "domain": "accessibility",
+      "purpose": "Acceptance checklist",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Standard"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TEST-000",
+      "path": "docs/13-testing/README.md",
+      "domain": "testing",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-TEST-001",
+      "path": "docs/13-testing/MASTER_TEST_PLAN.md",
+      "domain": "testing",
+      "purpose": "Master test plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-017"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TEST-002",
+      "path": "docs/13-testing/USER_ACCEPTANCE_TESTS.md",
+      "domain": "testing",
+      "purpose": "UAT catalog",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Journeys"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TEST-003",
+      "path": "docs/13-testing/CONTENT_AND_CITATION_TESTS.md",
+      "domain": "testing",
+      "purpose": "Content/citation tests",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Claims register"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TEST-004",
+      "path": "docs/13-testing/FORM_AND_DATA_TESTS.md",
+      "domain": "testing",
+      "purpose": "Form/data tests",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Form specs"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TEST-005",
+      "path": "docs/13-testing/ACCESSIBILITY_TESTS.md",
+      "domain": "testing",
+      "purpose": "Accessibility tests",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "A11y checklist"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TEST-006",
+      "path": "docs/13-testing/SECURITY_TESTS.md",
+      "domain": "testing",
+      "purpose": "Security tests",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Threat model"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-TEST-007",
+      "path": "docs/13-testing/H_DRIVE_COMPLIANCE_TEST.md",
+      "domain": "testing",
+      "purpose": "H-drive compliance tests",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "H-drive protocol"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DEP-000",
+      "path": "docs/14-deployment/README.md",
+      "domain": "deployment",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-DEP-001",
+      "path": "docs/14-deployment/GITHUB_SETUP.md",
+      "domain": "deployment",
+      "purpose": "GitHub setup instructions for Burt/Steve split",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-002"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DEP-002",
+      "path": "docs/14-deployment/NETLIFY_SETUP.md",
+      "domain": "deployment",
+      "purpose": "Netlify setup plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "GitHub setup"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DEP-003",
+      "path": "docs/14-deployment/ENVIRONMENT_VARIABLE_PLAN.md",
+      "domain": "deployment",
+      "purpose": "Env var plan (no secrets in git)",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Environment model"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DEP-004",
+      "path": "docs/14-deployment/DEPLOYMENT_RETURN_FORMAT.md",
+      "domain": "deployment",
+      "purpose": "Deploy return format",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Cursor return protocol"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-DEP-005",
+      "path": "docs/14-deployment/ROLLBACK_PLAN.md",
+      "domain": "deployment",
+      "purpose": "Rollback plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Netlify/GitHub"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-DEP-006",
+      "path": "docs/14-deployment/DOMAIN_AND_DNS_PLAN.md",
+      "domain": "deployment",
+      "purpose": "Domain/DNS plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "ADR-024"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-LNCH-000",
+      "path": "docs/15-launch/README.md",
+      "domain": "launch",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-LNCH-001",
+      "path": "docs/15-launch/LAUNCH_CHECKLIST.md",
+      "domain": "launch",
+      "purpose": "Launch checklist",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "All domains"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-LNCH-002",
+      "path": "docs/15-launch/24_HOUR_SPRINT_PLAN.md",
+      "domain": "launch",
+      "purpose": "Disciplined sprint plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Scope"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-LNCH-003",
+      "path": "docs/15-launch/LAUNCH_CONTENT_FREEZE.md",
+      "domain": "launch",
+      "purpose": "Content freeze rules",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Legal gate"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-LNCH-004",
+      "path": "docs/15-launch/LEGAL_VERIFICATION_GATE.md",
+      "domain": "launch",
+      "purpose": "Legal verification gate",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Claims register"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-LNCH-005",
+      "path": "docs/15-launch/SOFT_LAUNCH_PLAN.md",
+      "domain": "launch",
+      "purpose": "Soft-launch plan",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Checklist"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-LNCH-006",
+      "path": "docs/15-launch/POST_LAUNCH_OBSERVATION_PLAN.md",
+      "domain": "launch",
+      "purpose": "Post-launch observation",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Phase 14"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FUT-000",
+      "path": "docs/16-future-expansion/README.md",
+      "domain": "future",
+      "purpose": "Domain index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-FUT-001",
+      "path": "docs/16-future-expansion/VOLUNTEER_MANAGEMENT_ROADMAP.md",
+      "domain": "future",
+      "purpose": "Deferred volunteer CRM roadmap",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Scope boundaries"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FUT-002",
+      "path": "docs/16-future-expansion/FIELD_ORGANIZING_ROADMAP.md",
+      "domain": "future",
+      "purpose": "Deferred field organizing",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Scope"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FUT-003",
+      "path": "docs/16-future-expansion/REFERENDUM_READINESS_ROADMAP.md",
+      "domain": "future",
+      "purpose": "Deferred referendum ops",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Legal research"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FUT-004",
+      "path": "docs/16-future-expansion/LEGISLATIVE_ACTION_NETWORK_ROADMAP.md",
+      "domain": "future",
+      "purpose": "Deferred legislative network",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Scope"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FUT-005",
+      "path": "docs/16-future-expansion/TRAINING_AND_TOWN_HALL_ROADMAP.md",
+      "domain": "future",
+      "purpose": "Deferred training/town halls platform",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Scope"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-FUT-006",
+      "path": "docs/16-future-expansion/FUTURE_FEATURE_REGISTER.md",
+      "domain": "future",
+      "purpose": "Future feature register",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "All future docs"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "planning"
+    },
+    {
+      "id": "DOC-ADR-000",
+      "path": "docs/17-decisions/README.md",
+      "domain": "decisions",
+      "purpose": "Decisions folder index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ADR-001",
+      "path": "docs/17-decisions/ADR_INDEX.md",
+      "domain": "decisions",
+      "purpose": "ADR index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Register"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ADR-002",
+      "path": "docs/17-decisions/ADR_TEMPLATE.md",
+      "domain": "decisions",
+      "purpose": "ADR template",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-ADR-003",
+      "path": "docs/17-decisions/ADR-001-h-drive-only-workspace.md",
+      "domain": "decisions",
+      "purpose": "ADR-001 body",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "H-drive protocol"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-ADR-004",
+      "path": "docs/17-decisions/ADR-002-github-netlify-deployment.md",
+      "domain": "decisions",
+      "purpose": "ADR-002 body",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Deploy protocol"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "binding"
+    },
+    {
+      "id": "DOC-ADR-LEG-001",
+      "path": "docs/17-decisions/ADR-001-project-root-and-h-drive-only.md",
+      "domain": "decisions",
+      "purpose": "Legacy duplicate ADR-001",
+      "requiredBeforeCode": false,
+      "status": "superseded",
+      "dependencies": [
+        "Canonical ADR-001"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "legacy"
+    },
+    {
+      "id": "DOC-ADR-LEG-002",
+      "path": "docs/17-decisions/ADR-013-git-and-netlify-deployment.md",
+      "domain": "decisions",
+      "purpose": "Legacy misnumbered deploy ADR",
+      "requiredBeforeCode": false,
+      "status": "superseded",
+      "dependencies": [
+        "Canonical ADR-002"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "legacy"
+    },
+    {
+      "id": "DOC-AUD-000",
+      "path": "docs/18-audits/README.md",
+      "domain": "audits",
+      "purpose": "Audits folder index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-AUD-001",
+      "path": "docs/18-audits/AUDIT_INDEX.md",
+      "domain": "audits",
+      "purpose": "Audit index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Gate"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-AUD-002",
+      "path": "docs/18-audits/AUDIT_TEMPLATE.md",
+      "domain": "audits",
+      "purpose": "Audit template",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-AUD-003",
+      "path": "docs/18-audits/DOCUMENTATION_COMPLETENESS_AUDIT.md",
+      "domain": "audits",
+      "purpose": "Pre-code completeness audit",
+      "requiredBeforeCode": true,
+      "status": "planned",
+      "dependencies": [
+        "Phase 7"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": null,
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-AUD-004",
+      "path": "docs/18-audits/LEGAL_RESEARCH_READINESS_AUDIT.md",
+      "domain": "audits",
+      "purpose": "Legal research readiness audit",
+      "requiredBeforeCode": true,
+      "status": "planned",
+      "dependencies": [
+        "Phase 1F/7"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": null,
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-AUD-005",
+      "path": "docs/18-audits/CONTENT_COVERAGE_AUDIT.md",
+      "domain": "audits",
+      "purpose": "Content coverage audit",
+      "requiredBeforeCode": true,
+      "status": "planned",
+      "dependencies": [
+        "Phase 2F/7"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": null,
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-AUD-006",
+      "path": "docs/18-audits/ROUTE_AND_NAVIGATION_AUDIT.md",
+      "domain": "audits",
+      "purpose": "Route/nav audit",
+      "requiredBeforeCode": true,
+      "status": "planned",
+      "dependencies": [
+        "Phase 3/7"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": null,
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-AUD-007",
+      "path": "docs/18-audits/FORM_AND_CONSENT_AUDIT.md",
+      "domain": "audits",
+      "purpose": "Form/consent audit",
+      "requiredBeforeCode": true,
+      "status": "planned",
+      "dependencies": [
+        "Phase 5/7"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": false,
+      "lastUpdated": null,
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-AUD-008",
+      "path": "docs/18-audits/DATA_MODEL_AUDIT.md",
+      "domain": "audits",
+      "purpose": "Data model audit",
+      "requiredBeforeCode": true,
+      "status": "planned",
+      "dependencies": [
+        "Phase 5/7"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": null,
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-AUD-009",
+      "path": "docs/18-audits/SECURITY_AND_PRIVACY_AUDIT.md",
+      "domain": "audits",
+      "purpose": "Security/privacy audit",
+      "requiredBeforeCode": true,
+      "status": "planned",
+      "dependencies": [
+        "Phase 5–6/7"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": null,
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-AUD-010",
+      "path": "docs/18-audits/ACCESSIBILITY_PLANNING_AUDIT.md",
+      "domain": "audits",
+      "purpose": "A11y planning audit",
+      "requiredBeforeCode": true,
+      "status": "planned",
+      "dependencies": [
+        "Phase 4/7"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": null,
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-AUD-011",
+      "path": "docs/18-audits/DEPLOYMENT_READINESS_AUDIT.md",
+      "domain": "audits",
+      "purpose": "Deployment readiness audit",
+      "requiredBeforeCode": true,
+      "status": "planned",
+      "dependencies": [
+        "Phase 6/7"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": null,
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-AUD-012",
+      "path": "docs/18-audits/H_DRIVE_COMPLIANCE_AUDIT.md",
+      "domain": "audits",
+      "purpose": "H-drive compliance audit",
+      "requiredBeforeCode": true,
+      "status": "planned",
+      "dependencies": [
+        "Every phase"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": null,
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-AUD-013",
+      "path": "docs/18-audits/SCOPE_CONTROL_AUDIT.md",
+      "domain": "audits",
+      "purpose": "Scope-control audit",
+      "requiredBeforeCode": true,
+      "status": "planned",
+      "dependencies": [
+        "Phase 7"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": null,
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-AUD-014",
+      "path": "docs/18-audits/LAUNCH_READINESS_AUDIT.md",
+      "domain": "audits",
+      "purpose": "Launch readiness audit",
+      "requiredBeforeCode": true,
+      "status": "planned",
+      "dependencies": [
+        "Phase 12–13"
+      ],
+      "legalReviewRequired": true,
+      "steveDecisionRequired": true,
+      "lastUpdated": null,
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-HO-000",
+      "path": "docs/19-handoffs/README.md",
+      "domain": "handoffs",
+      "purpose": "Handoffs index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-HO-001",
+      "path": "docs/19-handoffs/HANDOFF_TEMPLATE.md",
+      "domain": "handoffs",
+      "purpose": "Handoff template",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-HO-002",
+      "path": "docs/19-handoffs/CURRENT_THREAD_HANDOFF.md",
+      "domain": "handoffs",
+      "purpose": "Current thread handoff",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "BUILD_STATE"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-PRJ-000",
+      "path": ".project/README.md",
+      "domain": "project-state",
+      "purpose": "Machine state orientation",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-PRJ-001",
+      "path": ".project/PROJECT_MANIFEST.json",
+      "domain": "project-state",
+      "purpose": "Project manifest",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Charter"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "machine"
+    },
+    {
+      "id": "DOC-PRJ-002",
+      "path": ".project/BUILD_STATE.json",
+      "domain": "project-state",
+      "purpose": "Live build state",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Queue"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "machine"
+    },
+    {
+      "id": "DOC-PRJ-003",
+      "path": ".project/DOCUMENTATION_GATE.json",
+      "domain": "project-state",
+      "purpose": "Gate mirror",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Gate doc"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": true,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "machine"
+    },
+    {
+      "id": "DOC-PRJ-004",
+      "path": ".project/WORKSPACE_ENVIRONMENT.json",
+      "domain": "project-state",
+      "purpose": "Workspace env metadata",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "H-drive"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "machine"
+    },
+    {
+      "id": "DOC-PRJ-005",
+      "path": ".project/PHASE_ROADMAP.json",
+      "domain": "project-state",
+      "purpose": "Roadmap mirror",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "PHASE_ROADMAP.md"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "machine"
+    },
+    {
+      "id": "DOC-PRJ-006",
+      "path": ".project/SLICE_QUEUE.json",
+      "domain": "project-state",
+      "purpose": "Queue mirror",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "BUILD_QUEUE.md"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "machine"
+    },
+    {
+      "id": "DOC-PRJ-007",
+      "path": ".project/DOCUMENTATION_REGISTRY.json",
+      "domain": "project-state",
+      "purpose": "Registry mirror",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "This file"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "machine"
+    },
+    {
+      "id": "DOC-PRJ-008",
+      "path": ".project/DECISION_REGISTER.json",
+      "domain": "project-state",
+      "purpose": "Decision mirror",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "DECISION_REGISTER.md"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "machine"
+    },
+    {
+      "id": "DOC-PRJ-009",
+      "path": ".project/DEPENDENCY_REGISTER.json",
+      "domain": "project-state",
+      "purpose": "Dependency mirror",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "DEPENDENCY_REGISTER.md"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "machine"
+    },
+    {
+      "id": "DOC-PRJ-010",
+      "path": ".project/RISK_REGISTER.json",
+      "domain": "project-state",
+      "purpose": "Risk mirror",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "RISK_REGISTER.md"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "machine"
+    },
+    {
+      "id": "DOC-PRJ-011",
+      "path": ".project/OPEN_QUESTIONS.json",
+      "domain": "project-state",
+      "purpose": "Questions mirror",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "OPEN_QUESTIONS.md"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "machine"
+    },
+    {
+      "id": "DOC-PRJ-012",
+      "path": ".project/PROGRESS_SNAPSHOT.json",
+      "domain": "project-state",
+      "purpose": "Progress snapshot",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "PROJECT_STATUS"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "machine"
+    },
+    {
+      "id": "DOC-SCR-000",
+      "path": "scripts/README.md",
+      "domain": "scripts",
+      "purpose": "Scripts index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-SCR-001",
+      "path": "scripts/enter-citizens-workspace.ps1",
+      "domain": "scripts",
+      "purpose": "Enter H-drive workspace",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "H-drive"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-SCR-002",
+      "path": "scripts/verify-h-drive-only.ps1",
+      "domain": "scripts",
+      "purpose": "H-drive verify",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Protocol"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-SCR-003",
+      "path": "scripts/validate-governance.ps1",
+      "domain": "scripts",
+      "purpose": "Governance validate",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "Governance"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-SCR-004",
+      "path": "scripts/project-status.ps1",
+      "domain": "scripts",
+      "purpose": "Status printer",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [
+        "BUILD_STATE"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-SCR-005",
+      "path": "scripts/validate-documentation-foundation.ps1",
+      "domain": "scripts",
+      "purpose": "Phase 0 doc validator",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Registry"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-SCR-006",
+      "path": "scripts/sync-documentation-status.ps1",
+      "domain": "scripts",
+      "purpose": "Sync generated status blocks",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "JSON state"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-SCR-007",
+      "path": "scripts/documentation-inventory.ps1",
+      "domain": "scripts",
+      "purpose": "Documentation inventory",
+      "requiredBeforeCode": true,
+      "status": "in_progress",
+      "dependencies": [
+        "Registry"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-RPT-000",
+      "path": "reports/README.md",
+      "domain": "reports",
+      "purpose": "Reports index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    },
+    {
+      "id": "DOC-RPT-001",
+      "path": "reports/PHASE_NEGATIVE_1_COMPLETION_REPORT.md",
+      "domain": "reports",
+      "purpose": "Phase −1 completion",
+      "requiredBeforeCode": false,
+      "status": "accepted",
+      "dependencies": [
+        "Phase −1"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-RPT-002",
+      "path": "reports/PHASE_NEGATIVE_1_GOVERNANCE_VALIDATION.md",
+      "domain": "reports",
+      "purpose": "Phase −1 governance validation",
+      "requiredBeforeCode": false,
+      "status": "accepted",
+      "dependencies": [
+        "Phase −1"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-RPT-003",
+      "path": "reports/PHASE_NEGATIVE_1_H_DRIVE_COMPLIANCE.md",
+      "domain": "reports",
+      "purpose": "Phase −1 H-drive compliance",
+      "requiredBeforeCode": false,
+      "status": "accepted",
+      "dependencies": [
+        "Phase −1"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-RPT-004",
+      "path": "reports/PHASE_NEGATIVE_1_PREFLIGHT_AUDIT.md",
+      "domain": "reports",
+      "purpose": "Phase −1 preflight",
+      "requiredBeforeCode": false,
+      "status": "accepted",
+      "dependencies": [
+        "Phase −1"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-RPT-005",
+      "path": "reports/PHASE_0_BASELINE_AUDIT.md",
+      "domain": "reports",
+      "purpose": "Phase 0 baseline",
+      "requiredBeforeCode": false,
+      "status": "accepted",
+      "dependencies": [
+        "Phase 0 start"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-RPT-006",
+      "path": "reports/PHASE_0_DOCUMENTATION_INVENTORY.md",
+      "domain": "reports",
+      "purpose": "Phase 0 inventory",
+      "requiredBeforeCode": false,
+      "status": "in_progress",
+      "dependencies": [
+        "Inventory script"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-RPT-007",
+      "path": "reports/PHASE_0_DOCUMENTATION_FOUNDATION_VALIDATION.md",
+      "domain": "reports",
+      "purpose": "Phase 0 validation",
+      "requiredBeforeCode": false,
+      "status": "in_progress",
+      "dependencies": [
+        "Validator"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-RPT-008",
+      "path": "reports/PHASE_0_SCOPE_CONTROL_AUDIT.md",
+      "domain": "reports",
+      "purpose": "Phase 0 scope control",
+      "requiredBeforeCode": false,
+      "status": "in_progress",
+      "dependencies": [
+        "Scope"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-RPT-009",
+      "path": "reports/PHASE_0_H_DRIVE_COMPLIANCE.md",
+      "domain": "reports",
+      "purpose": "Phase 0 H-drive",
+      "requiredBeforeCode": false,
+      "status": "in_progress",
+      "dependencies": [
+        "Verify script"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-RPT-010",
+      "path": "reports/PHASE_0_COMPLETION_REPORT.md",
+      "domain": "reports",
+      "purpose": "Phase 0 completion",
+      "requiredBeforeCode": false,
+      "status": "planned",
+      "dependencies": [
+        "Phase 0 end"
+      ],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": null,
+      "sourceOfTruthLevel": "evidence"
+    },
+    {
+      "id": "DOC-DOCS-000",
+      "path": "docs/README.md",
+      "domain": "docs",
+      "purpose": "Docs tree index",
+      "requiredBeforeCode": true,
+      "status": "accepted",
+      "dependencies": [],
+      "legalReviewRequired": false,
+      "steveDecisionRequired": false,
+      "lastUpdated": "2026-07-27",
+      "sourceOfTruthLevel": "operating"
+    }
+  ]
+}

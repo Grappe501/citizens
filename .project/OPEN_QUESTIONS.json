@@ -1,0 +1,343 @@
+{
+  "documentationGate": "CLOSED",
+  "implementationAuthorized": false,
+  "updatedAt": "2026-07-27T16:08:00-05:00",
+  "questions": [
+    {
+      "id": "OQ-S-001",
+      "section": "steve",
+      "question": "Final public project name?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-S-002",
+      "section": "steve",
+      "question": "Final domain?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-S-003",
+      "section": "steve",
+      "question": "Public posture: explicitly nonpartisan, cross-partisan, or issue-advocacy?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-S-004",
+      "section": "steve",
+      "question": "Whether supporters may publicly identify themselves?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-S-005",
+      "section": "steve",
+      "question": "Whether live public supporter counts will be displayed?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-S-006",
+      "section": "steve",
+      "question": "Whether donations are part of launch scope?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-S-007",
+      "section": "steve",
+      "question": "Whether a formal legal review will occur before launch?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-S-008",
+      "section": "steve",
+      "question": "Who receives leadership applications?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-S-009",
+      "section": "steve",
+      "question": "Whether email confirmation is required?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-S-010",
+      "section": "steve",
+      "question": "Whether text messaging is launch scope or consent-only preparation?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-S-011",
+      "section": "steve",
+      "question": "Whether town halls begin immediately after the November 2026 general election?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-S-012",
+      "section": "steve",
+      "question": "Whether public county pages launch with zero-state placeholders or only active counties?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-S-013",
+      "section": "steve",
+      "question": "GitHub repository creation/connection?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-S-014",
+      "section": "steve",
+      "question": "Netlify site connection?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-L-001",
+      "section": "legal",
+      "question": "What exact holdings and non-holdings must every public CU summary include?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": false,
+      "status": "open"
+    },
+    {
+      "id": "OQ-L-002",
+      "section": "legal",
+      "question": "What are the current Arkansas initiative, referendum, and constitutional amendment requirements?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": false,
+      "status": "open"
+    },
+    {
+      "id": "OQ-L-003",
+      "section": "legal",
+      "question": "What is the exact Hawaii legislative vehicle and status for the case study?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": false,
+      "status": "open"
+    },
+    {
+      "id": "OQ-L-004",
+      "section": "legal",
+      "question": "What is the exact Montana measure/history and outcome framing?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": false,
+      "status": "open"
+    },
+    {
+      "id": "OQ-L-005",
+      "section": "legal",
+      "question": "Which federal and state reform options can be described without implying unlawful state power?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": false,
+      "status": "open"
+    },
+    {
+      "id": "OQ-L-006",
+      "section": "legal",
+      "question": "Which claims are educational opinion vs citeable legal fact?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": false,
+      "status": "open"
+    },
+    {
+      "id": "OQ-C-001",
+      "section": "content",
+      "question": "Exact pledge language?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-C-002",
+      "section": "content",
+      "question": "How strongly to emphasize constitutional conservatism vs progressive reform audiences on the landing hero?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-C-003",
+      "section": "content",
+      "question": "FAQ depth vs drilldown depth tradeoff?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-C-004",
+      "section": "content",
+      "question": "Tone for what the ruling did not do pages?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-T-001",
+      "section": "technical",
+      "question": "Final application framework?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-T-002",
+      "section": "technical",
+      "question": "Database provider and data-access layer?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-T-003",
+      "section": "technical",
+      "question": "Search implementation approach?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-T-004",
+      "section": "technical",
+      "question": "CMS vs git-backed content storage?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-T-005",
+      "section": "technical",
+      "question": "Error monitoring vendor?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-P-001",
+      "section": "privacy",
+      "question": "Whether full residential address is required at first contact?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-P-002",
+      "section": "privacy",
+      "question": "Retention periods by record type?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-P-003",
+      "section": "privacy",
+      "question": "Public identification / directory rules?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-P-004",
+      "section": "privacy",
+      "question": "Export and deletion SLA for requests?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-D-001",
+      "section": "design",
+      "question": "Visual direction and brand marks?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-D-002",
+      "section": "design",
+      "question": "Typography and token system choices?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-D-003",
+      "section": "design",
+      "question": "Citation/footnote visual pattern density?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-LN-001",
+      "section": "launch",
+      "question": "Soft-launch audience and duration?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-LN-002",
+      "section": "launch",
+      "question": "Content freeze start relative to legal verification?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-LN-003",
+      "section": "launch",
+      "question": "Production analytics enabled at T0?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-F-001",
+      "section": "future",
+      "question": "When (if ever) to authorize volunteer-management Phase 1 features post-launch?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-F-002",
+      "section": "future",
+      "question": "Petition circulation management priority vs legislative action network?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    },
+    {
+      "id": "OQ-F-003",
+      "section": "future",
+      "question": "Training/certification system necessity?",
+      "blocksNextSlice": false,
+      "canRemainUnresolvedInPhase1": true,
+      "status": "open"
+    }
+  ]
+}

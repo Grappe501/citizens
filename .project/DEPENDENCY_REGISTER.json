@@ -1,0 +1,187 @@
+{
+  "documentationGate": "CLOSED",
+  "implementationAuthorized": false,
+  "updatedAt": "2026-07-27T16:08:00-05:00",
+  "dependencies": [
+    {
+      "id": "DEP-001",
+      "dependent": "Phase 1B Arkansas research; Arkansas law pages; signature-rule content",
+      "prerequisite": "Current Arkansas constitutional and statutory primary sources",
+      "owner": "Burt (retrieve); Ernie (method); Steve (accept risk posture)",
+      "status": "open",
+      "blockingEffect": "Cannot mark Arkansas process claims verified",
+      "resolutionPath": "Follow ARKANSAS_LAW_VERIFICATION_CHECKLIST.md; record sources in research/arkansas/"
+    },
+    {
+      "id": "DEP-002",
+      "dependent": "Public claims about initiative/referendum signature windows and deadlines",
+      "prerequisite": "Statutory text plus any controlling litigation/Attorney General or official election guidance verification",
+      "owner": "Burt / Ernie",
+      "status": "open",
+      "blockingEffect": "Misstatement risk High if published early",
+      "resolutionPath": "Verify in 1B/1F; withhold public final numbers until claims register says verified"
+    },
+    {
+      "id": "DEP-003",
+      "dependent": "Hawaii case-study page and Phase 1C",
+      "prerequisite": "Exact bill identification from official Hawaii legislative records",
+      "owner": "Burt / Ernie",
+      "status": "open",
+      "blockingEffect": "Cannot finalize Hawaii narrative or citations",
+      "resolutionPath": "Execute HAWAII_CASE_STUDY_RESEARCH_SPEC.md; store IDs in research/hawaii/"
+    },
+    {
+      "id": "DEP-004",
+      "dependent": "Montana case-study page and Phase 1D",
+      "prerequisite": "Exact measure and legal/legislative history identification from official records",
+      "owner": "Burt / Ernie",
+      "status": "open",
+      "blockingEffect": "Cannot finalize Montana narrative or citations",
+      "resolutionPath": "Execute MONTANA_CASE_STUDY_RESEARCH_SPEC.md; store IDs in research/montana/"
+    },
+    {
+      "id": "DEP-005",
+      "dependent": "Form consent language; pledge/volunteer/leadership specs",
+      "prerequisite": "Privacy architecture and communication-purpose rules (ADR-014)",
+      "owner": "Ernie draft; Steve accept",
+      "status": "open",
+      "blockingEffect": "Consent copy and form fields cannot finalize",
+      "resolutionPath": "Complete PRIVACY_MODEL.md + CONSENT_LANGUAGE_PLAN.md in Phase 5 before Phase 10"
+    },
+    {
+      "id": "DEP-006",
+      "dependent": "County pages / county network UX",
+      "prerequisite": "County data model + public/private boundary (ADR-013)",
+      "owner": "Ernie / Burt",
+      "status": "open",
+      "blockingEffect": "Public county UI could leak PII or invent coverage",
+      "resolutionPath": "Accept boundary docs in Phase 5; UX in 3E stays aggregated"
+    },
+    {
+      "id": "DEP-007",
+      "dependent": "Admin architecture and Phase 11",
+      "prerequisite": "Authentication decision (ADR-006)",
+      "owner": "Steve",
+      "status": "open",
+      "blockingEffect": "Admin implementation blocked",
+      "resolutionPath": "Decide auth in Phase 6C window; keep admin scope narrow (ADR-012)"
+    },
+    {
+      "id": "DEP-008",
+      "dependent": "Phases 8–13 implementation slices",
+      "prerequisite": "Documentation gate PASS + Steve implementation authorization",
+      "owner": "Steve / Ernie audit / Burt",
+      "status": "open",
+      "blockingEffect": "All application code blocked",
+      "resolutionPath": "Run Phase 7 audit package; Steve records authorization"
+    },
+    {
+      "id": "DEP-009",
+      "dependent": "Netlify production deployment verification",
+      "prerequisite": "GitHub remote connected + Netlify site linked to repo",
+      "owner": "Steve (accounts); Burt (verify)",
+      "status": "open",
+      "blockingEffect": "Cannot complete deploy evidence; does not block docs/research",
+      "resolutionPath": "Steve connects GitHub then Netlify; Burt pushes and verifies"
+    },
+    {
+      "id": "DEP-010",
+      "dependent": "Phase 2 content–legal alignment audit",
+      "prerequisite": "Phase 1F legal claims register with statuses",
+      "owner": "Burt / Ernie",
+      "status": "open",
+      "blockingEffect": "Content cannot claim legal alignment",
+      "resolutionPath": "Finish 1A–1F; link claim IDs in content matrix"
+    },
+    {
+      "id": "DEP-011",
+      "dependent": "Phase 3A canonical sitemap acceptance",
+      "prerequisite": "Stable Phase 2 page-family list and CTA inventory",
+      "owner": "Ernie / Burt",
+      "status": "open",
+      "blockingEffect": "Routes may churn if content families shift",
+      "resolutionPath": "Complete 2C/2D before promoting sitemap off provisional"
+    },
+    {
+      "id": "DEP-012",
+      "dependent": "Live public supporter counters (if ever enabled)",
+      "prerequisite": "Verified counting rules, anti-fraud, and Steve product decision",
+      "owner": "Steve",
+      "status": "open",
+      "blockingEffect": "Fake or premature 60k-style claims are High trust risk",
+      "resolutionPath": "Default launch posture: no unverified counters; decide explicitly later"
+    },
+    {
+      "id": "DEP-013",
+      "dependent": "Pledge UX copy distinguishing pledge vs petition",
+      "prerequisite": "Legal claims + message guardrails + form specs",
+      "owner": "Ernie / Burt",
+      "status": "open",
+      "blockingEffect": "Users may think pledges are ballot signatures",
+      "resolutionPath": "Explicit disclaimer pattern in CTA and form specs (Phases 2/5)"
+    },
+    {
+      "id": "DEP-014",
+      "dependent": "Domain cutover and public naming on launch assets",
+      "prerequisite": "ADR-024 final name/domain decisions",
+      "owner": "Steve",
+      "status": "open",
+      "blockingEffect": "Blocks final DNS and brand freeze",
+      "resolutionPath": "Steve decides; DOMAIN_AND_DNS_PLAN.md executed in launch window"
+    },
+    {
+      "id": "DEP-015",
+      "dependent": "Email/SMS at launch",
+      "prerequisite": "ADR-008 / ADR-009 scope decisions + consent model",
+      "owner": "Steve",
+      "status": "open",
+      "blockingEffect": "Cannot implement messaging channels",
+      "resolutionPath": "Keep launch consent-prep capable; add providers only if Accepted"
+    },
+    {
+      "id": "DEP-016",
+      "dependent": "Phase 0 closure → Phase 1A ready",
+      "prerequisite": "Phase 0 validators PASS; research control docs present",
+      "owner": "Burt",
+      "status": "in_progress",
+      "blockingEffect": "1A should not start without research specs",
+      "resolutionPath": "Complete Phase 0 foundation slice"
+    },
+    {
+      "id": "DEP-017",
+      "dependent": "Leadership application routing",
+      "prerequisite": "Steve decision: who receives leadership applications",
+      "owner": "Steve",
+      "status": "open",
+      "blockingEffect": "Blocks final notification routing, not Phase 1 research",
+      "resolutionPath": "Record in OPEN_QUESTIONS; decide before Phase 10 leadership go-live"
+    },
+    {
+      "id": "DEP-018",
+      "dependent": "Funding principles page accuracy",
+      "prerequisite": "Steve decision on whether donations are launch scope + legal constraints",
+      "owner": "Steve / counsel as needed",
+      "status": "open",
+      "blockingEffect": "Funding appearance risk if vague",
+      "resolutionPath": "Decide donations scope; publish principles consistent with law and posture"
+    },
+    {
+      "id": "DEP-019",
+      "dependent": "Accessibility acceptance at hardening",
+      "prerequisite": "WCAG 2.2 AA plan + design/a11y test evidence",
+      "owner": "Burt / Ernie",
+      "status": "open",
+      "blockingEffect": "Launch hardening can FAIL",
+      "resolutionPath": "Execute a11y docs Phases 0/4/6/12"
+    },
+    {
+      "id": "DEP-020",
+      "dependent": "H-drive compliance continuity",
+      "prerequisite": "Workspace entry script + cache env wrappers used before tooling",
+      "owner": "Burt",
+      "status": "open",
+      "blockingEffect": "C-drive leakage warnings or FAIL",
+      "resolutionPath": "Always enter-citizens-workspace.ps1; run verify script each major slice"
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "documentationGate": "CLOSED",
+  "implementationAuthorized": false,
+  "updatedAt": "2026-07-27T16:08:00-05:00",
+  "decisions": [
+    {
+      "id": "ADR-001",
+      "decision": "H-drive-only workspace (H:\\citizens sole project root; project caches under H:)",
+      "status": "Accepted",
+      "owner": "Steve",
+      "date": "2026-07-27",
+      "phaseNeeded": "-1",
+      "blockingImpact": "Blocks any plan that writes project-controlled artifacts to C:\\",
+      "recommendation": "Keep binding; validate every slice",
+      "relatedFiles": [
+        "docs/17-decisions/ADR-001-h-drive-only-workspace.md",
+        "docs/00-governance/H_DRIVE_ONLY_PROTOCOL.md"
+      ]
+    },
+    {
+      "id": "ADR-002",
+      "decision": "GitHub-to-Netlify deployment model (normal deploys via GitHub, not ad-hoc local Netlify as primary)",
+      "status": "Accepted",
+      "owner": "Steve",
+      "date": "2026-07-27",
+      "phaseNeeded": "-1 / 6 / 13",
+      "blockingImpact": "Remote and site IDs still pending; does not block documentation",
+      "recommendation": "Proceed with high-level model; Steve connects GitHub/Netlify when ready; identifiers undecided",
+      "relatedFiles": [
+        "docs/17-decisions/ADR-002-github-netlify-deployment.md",
+        "docs/14-deployment/GITHUB_SETUP.md",
+        "docs/14-deployment/NETLIFY_SETUP.md"
+      ]
+    },
+    {
+      "id": "ADR-003",
+      "decision": "Application framework",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "6A",
+      "blockingImpact": "Blocks Phase 8 scaffold until Accepted",
+      "recommendation": "Next.js / TypeScript family is a candidate only—not selected in Phase 0",
+      "relatedFiles": [
+        "docs/10-technical-architecture/STACK_DECISION_FRAMEWORK.md"
+      ]
+    },
+    {
+      "id": "ADR-004",
+      "decision": "Database provider",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "5–6",
+      "blockingImpact": "Blocks persistent store implementation",
+      "recommendation": "PostgreSQL family is a planning candidate; exact provider undecided",
+      "relatedFiles": [
+        "docs/07-data/DATA_STRATEGY.md"
+      ]
+    },
+    {
+      "id": "ADR-005",
+      "decision": "Data-access layer",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "5–6",
+      "blockingImpact": "Blocks schema/code generation choices",
+      "recommendation": "Typed data-access layer (Prisma or equivalent) is a candidate only",
+      "relatedFiles": [
+        "docs/07-data/CONCEPTUAL_ENTITY_MODEL.md"
+      ]
+    },
+    {
+      "id": "ADR-006",
+      "decision": "Authentication provider",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "5E / 6C",
+      "blockingImpact": "Blocks admin implementation and DEP-007 dependents",
+      "recommendation": "Choose least-privilege admin auth consistent with threat model; provider undecided",
+      "relatedFiles": [
+        "docs/09-admin/ROLE_MODEL_PLAN.md",
+        "docs/11-security-privacy/ADMIN_ACCESS_SECURITY.md"
+      ]
+    },
+    {
+      "id": "ADR-007",
+      "decision": "Form architecture",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "5C / 6",
+      "blockingImpact": "Blocks form implementation patterns",
+      "recommendation": "Server-handled intake with explicit consent fields; library undecided",
+      "relatedFiles": [
+        "docs/08-forms/FORM_MASTER_SPECIFICATION.md"
+      ]
+    },
+    {
+      "id": "ADR-008",
+      "decision": "Email provider",
+      "status": "Deferred",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "5–10 if launch needs mail",
+      "blockingImpact": "Blocks transactional email only if launch scope requires it",
+      "recommendation": "Defer until launch notifications are confirmed in scope",
+      "relatedFiles": [
+        "docs/08-forms/CONSENT_LANGUAGE_PLAN.md",
+        "OPEN_QUESTIONS.md"
+      ]
+    },
+    {
+      "id": "ADR-009",
+      "decision": "Text-message posture",
+      "status": "Deferred",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "5 / launch",
+      "blockingImpact": "Ambiguous SMS consent is a High privacy risk if mishandled",
+      "recommendation": "Consent-first; provider undecided; may be consent-prep only at launch",
+      "relatedFiles": [
+        "docs/11-security-privacy/CONSENT_AND_COMMUNICATION_RULES.md"
+      ]
+    },
+    {
+      "id": "ADR-010",
+      "decision": "Analytics provider",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "6E",
+      "blockingImpact": "Blocks analytics install",
+      "recommendation": "Privacy-preserving posture; no dark patterns; vendor undecided",
+      "relatedFiles": [
+        "docs/10-technical-architecture/ANALYTICS_PLAN.md"
+      ]
+    },
+    {
+      "id": "ADR-011",
+      "decision": "Citation model",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "1 / 2 / 4",
+      "blockingImpact": "Blocks verified public legal copy until model + research exist",
+      "recommendation": "Tiered sources + claim IDs + on-page citation patterns",
+      "relatedFiles": [
+        "docs/02-research/CITATION_STANDARD.md",
+        "docs/06-design-system/TRUST_PATTERN_LIBRARY.md"
+      ]
+    },
+    {
+      "id": "ADR-012",
+      "decision": "Launch admin scope",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "5E / 11",
+      "blockingImpact": "Prevents CRM creep if Accepted narrowly",
+      "recommendation": "Intake-and-review console only at launch",
+      "relatedFiles": [
+        "docs/09-admin/LAUNCH_ADMIN_SCOPE.md",
+        "docs/00-governance/SCOPE_BOUNDARIES.md"
+      ]
+    },
+    {
+      "id": "ADR-013",
+      "decision": "Public county data",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "3E / 5 / 9",
+      "blockingImpact": "Blocks public county UI data shape",
+      "recommendation": "Aggregated public metrics only; no public residential addresses",
+      "relatedFiles": [
+        "docs/07-data/PUBLIC_PRIVATE_DATA_BOUNDARY.md",
+        "docs/05-user-experience/COUNTY_NETWORK_EXPERIENCE.md"
+      ]
+    },
+    {
+      "id": "ADR-014",
+      "decision": "Privacy and consent model",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "5D",
+      "blockingImpact": "Blocks form consent finalization (DEP-005)",
+      "recommendation": "Purpose limitation, non-preselected consents, retention/deletion paths",
+      "relatedFiles": [
+        "docs/11-security-privacy/PRIVACY_MODEL.md"
+      ]
+    },
+    {
+      "id": "ADR-015",
+      "decision": "Future volunteer compatibility",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "5F",
+      "blockingImpact": "Blocks silent schema choices that paint into a corner",
+      "recommendation": "Reserve schema space; do not build volunteer platform at launch",
+      "relatedFiles": [
+        "docs/07-data/FUTURE_COMPATIBILITY.md",
+        "docs/16-future-expansion/VOLUNTEER_MANAGEMENT_ROADMAP.md"
+      ]
+    },
+    {
+      "id": "ADR-016",
+      "decision": "Styling and design-system implementation",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "4 / 8",
+      "blockingImpact": "Blocks CSS/component library install",
+      "recommendation": "Document tokens first; implementation approach undecided",
+      "relatedFiles": [
+        "docs/06-design-system/DESIGN_TOKEN_PLAN.md"
+      ]
+    },
+    {
+      "id": "ADR-017",
+      "decision": "Testing framework",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "6D / 12",
+      "blockingImpact": "Blocks CI test tooling choices",
+      "recommendation": "Plan unit/integration/e2e/a11y; tools undecided",
+      "relatedFiles": [
+        "docs/13-testing/MASTER_TEST_PLAN.md"
+      ]
+    },
+    {
+      "id": "ADR-018",
+      "decision": "Error monitoring",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "6D / 13–14",
+      "blockingImpact": "Blocks production monitoring install",
+      "recommendation": "Need error visibility without leaking PII; vendor undecided",
+      "relatedFiles": [
+        "docs/10-technical-architecture/ERROR_HANDLING.md"
+      ]
+    },
+    {
+      "id": "ADR-019",
+      "decision": "Search strategy",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "3D / 6",
+      "blockingImpact": "Blocks search implementation",
+      "recommendation": "Start with IA + simple discovery; advanced search undecided",
+      "relatedFiles": [
+        "docs/04-information-architecture/SEARCH_AND_DISCOVERY_PLAN.md"
+      ]
+    },
+    {
+      "id": "ADR-020",
+      "decision": "Content-management posture",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "6 / 9",
+      "blockingImpact": "Blocks CMS selection",
+      "recommendation": "Markdown/git-backed content is a candidate; not selected",
+      "relatedFiles": [
+        "docs/10-technical-architecture/CONTENT_STORAGE_PLAN.md"
+      ]
+    },
+    {
+      "id": "ADR-021",
+      "decision": "Geographic and district enrichment posture",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "5 / 9–10",
+      "blockingImpact": "Blocks legislator/district features beyond planning",
+      "recommendation": "Enrichment optional; privacy and accuracy risks if rushed",
+      "relatedFiles": [
+        "docs/07-data/COUNTY_AND_GEOGRAPHY_MODEL.md"
+      ]
+    },
+    {
+      "id": "ADR-022",
+      "decision": "Spam and abuse prevention",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "5C / 10",
+      "blockingImpact": "Blocks unprotected public forms",
+      "recommendation": "Layered bot resistance without punishing real users; tooling undecided",
+      "relatedFiles": [
+        "docs/08-forms/FORM_SECURITY_AND_SPAM_PLAN.md"
+      ]
+    },
+    {
+      "id": "ADR-023",
+      "decision": "Data export and deletion workflow",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "5D / 11",
+      "blockingImpact": "Blocks admin export/deletion implementation",
+      "recommendation": "Must exist before collecting real personal data",
+      "relatedFiles": [
+        "docs/09-admin/EXPORT_AND_DELETION_WORKFLOW.md"
+      ]
+    },
+    {
+      "id": "ADR-024",
+      "decision": "Domain and public naming",
+      "status": "Proposed",
+      "owner": "Steve",
+      "date": null,
+      "phaseNeeded": "Launch / branding",
+      "blockingImpact": "Blocks final public URL and wordmark",
+      "recommendation": "Working title exists; final public name and domain undecided",
+      "relatedFiles": [
+        "docs/14-deployment/DOMAIN_AND_DNS_PLAN.md",
+        "OPEN_QUESTIONS.md"
+      ]
+    }
+  ]
+}

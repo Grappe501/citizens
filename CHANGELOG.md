@@ -1,5 +1,26 @@
 # CHANGELOG
 
+## Phase 0 — Master Documentation Foundation
+
+**Slice:** `CITIZENS-PHASE-0-MASTER-DOCUMENTATION-FOUNDATION-1.0`
+**Date:** 2026-07-27
+
+### Added / established
+
+- Root planning system: `PHASE_ROADMAP.md`, `DOCUMENTATION_REGISTRY.md`, `BUILD_QUEUE.md`, decision/dependency/risk/open-question registers, content/research/launch dashboards
+- Substantive planning specs across docs domains 01–16 (vision through future expansion)
+- Machine-readable planning state under `.project/` (roadmap, slice queue, registries, progress snapshot)
+- Documentation foundation scripts: `validate-documentation-foundation.ps1`, `sync-documentation-status.ps1`, `documentation-inventory.ps1`
+- Phase 0 baseline, inventory, validation, scope-control, H-drive, and completion reports
+- Legacy ADR reconciliation under `docs/17-decisions/legacy/`
+
+### Explicitly not done
+
+- No application code or packages
+- No legal research conclusions or final public claims
+- No GitHub remote / Netlify application deploy
+- Documentation gate remains CLOSED
+
 ## Phase -1 — Governance and H-Drive Control
 
 **Slice:** `CITIZENS-PHASE-NEGATIVE-1-GOVERNANCE-AND-H-DRIVE-CONTROL-1.0`
