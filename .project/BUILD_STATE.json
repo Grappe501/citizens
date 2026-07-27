@@ -8,7 +8,8 @@
     "initialized": true,
     "branch": "main",
     "baselineCommit": "f04d580ef49e528ecab986810832837f551b588a",
-    "workingTree": "committing"
+    "completionCommit": "bc6019d686d6beae0a46d1fb17001fbd11441b8c",
+    "workingTree": "clean_after_phase_1b"
   },
   "remoteState": {
     "githubRemote": "pending Steve account-level setup",

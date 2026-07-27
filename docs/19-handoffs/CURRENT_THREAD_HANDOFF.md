@@ -12,7 +12,7 @@
 | **Current source of truth** | START_HERE + MASTER_BUILD_PLAN + PHASE_ROADMAP + `research/arkansas-law/` master I&R file + CU master case file |
 | **Documentation gate** | CLOSED |
 | **Implementation authority** | NOT AUTHORIZED |
-| **Git state** | Local `main`; baseline `f04d580`; Phase 1B commit at end of slice |
+| **Git state** | Local `main`; Phase 1B completion commit `bc6019d686d6beae0a46d1fb17001fbd11441b8c` |
 | **GitHub state** | Remote pending Steve account-level setup — push Phase -1/0/1A/1B when connected |
 | **Netlify state** | Public application deployment not applicable in Phase 1B |
 | **Known blockers** | GitHub remote (does not block Phase 1C research) |

@@ -12,7 +12,7 @@ Slice: CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0
 |---|---|
 | Slice | `CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0` |
 | Baseline commit | `f04d580ef49e528ecab986810832837f551b588a` |
-| Final commit | *(set after commit)* |
+| Final commit | `bc6019d686d6beae0a46d1fb17001fbd11441b8c` |
 | Research date | 2026-07-27 |
 
 ## Research products delivered
