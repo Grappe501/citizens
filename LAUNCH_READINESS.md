@@ -18,8 +18,8 @@ APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 Overall launch readiness (evidence-based): 20%
 Documentation gate: CLOSED
 Implementation authorization: NOT AUTHORIZED
-GitHub remote: pending Steve account-level setup
-Netlify: not applicable in Phase 1B
+GitHub remote: https://github.com/Grappe501/citizens.git
+Netlify: not connected — awaiting Steve site link after GitHub
 Synced from: .project/PROGRESS_SNAPSHOT.json and BUILD_STATE.json
 
 Progress bars:
@@ -103,3 +103,4 @@ Launch readiness         [##--------] 20%
 DOCUMENTATION GATE: CLOSED
 APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 ```
+

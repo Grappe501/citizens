@@ -1,7 +1,7 @@
 {
   "documentationGate": "CLOSED",
   "implementationAuthorized": false,
-  "updatedAt": "2026-07-27T17:30:00-05:00",
+  "updatedAt": "2026-07-27T17:35:00-05:00",
   "questions": [
     {
       "id": "OQ-S-001",
@@ -105,7 +105,8 @@
       "question": "GitHub repository creation/connection?",
       "blocksNextSlice": false,
       "canRemainUnresolvedInPhase1": true,
-      "status": "open"
+      "status": "resolved",
+      "notes": "Connected: https://github.com/Grappe501/citizens.git; main pushed"
     },
     {
       "id": "OQ-S-014",

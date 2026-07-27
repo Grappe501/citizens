@@ -1,7 +1,7 @@
 {
   "documentationGate": "CLOSED",
   "implementationAuthorized": false,
-  "updatedAt": "2026-07-27T17:30:00-05:00",
+  "updatedAt": "2026-07-27T17:35:00-05:00",
   "dependencies": [
     {
       "id": "DEP-001",
@@ -80,9 +80,9 @@
       "dependent": "Netlify production deployment verification",
       "prerequisite": "GitHub remote connected + Netlify site linked to repo",
       "owner": "Steve (accounts); Burt (verify)",
-      "status": "open",
-      "blockingEffect": "Cannot complete deploy evidence; does not block docs/research",
-      "resolutionPath": "Steve connects GitHub then Netlify; Burt pushes and verifies"
+      "status": "in_progress",
+      "blockingEffect": "Cannot complete deploy evidence until Netlify linked; does not block docs/research",
+      "resolutionPath": "GitHub https://github.com/Grappe501/citizens.git connected and pushed; Steve connects Netlify when ready"
     },
     {
       "id": "DEP-010",

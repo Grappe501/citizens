@@ -12,10 +12,10 @@
 | **Current source of truth** | START_HERE + MASTER_BUILD_PLAN + PHASE_ROADMAP + `research/arkansas-law/` master I&R file + CU master case file |
 | **Documentation gate** | CLOSED |
 | **Implementation authority** | NOT AUTHORIZED |
-| **Git state** | Local `main`; Phase 1B completion commit `bc6019d686d6beae0a46d1fb17001fbd11441b8c` |
-| **GitHub state** | Remote pending Steve account-level setup — push Phase -1/0/1A/1B when connected |
-| **Netlify state** | Public application deployment not applicable in Phase 1B |
-| **Known blockers** | GitHub remote (does not block Phase 1C research) |
+| **Git state** | Local `main` tracking `origin/main`; Phase 1B research commit `bc6019d`; HEAD pushed |
+| **GitHub state** | Connected: https://github.com/Grappe501/citizens.git — Phase −1/0/1A/1B pushed |
+| **Netlify state** | Not connected yet (GitHub ready; site link still pending) |
+| **Known blockers** | Netlify site connection optional for research; does not block Phase 1C |
 | **Known risks** | Do not publish fifty-county as settled law; do not assert “only between elections”; do not invent signature totals; do not equate pledges with petition signatures; do not claim AR can overturn *Citizens United*; re-check 2025 Act injunction scopes |
 | **Next slice** | `CITIZENS-PHASE-1C-HAWAII-LEGISLATIVE-CASE-STUDY-1.0` |
 | **Forbidden actions** | App code; packages; final public process/CU copy marked approved; Hawaii/Montana completion claims; treating enjoined rules as enforceable |

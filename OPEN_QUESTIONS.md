@@ -38,7 +38,7 @@ APPLICATION IMPLEMENTATION: NOT AUTHORIZED
 | OQ-S-010 | Whether text messaging is launch scope or consent-only preparation? | Privacy / SMS | safe_during_phase_1; decide_before_forms_live | ADR-009 |
 | OQ-S-011 | Whether town halls begin immediately after the November 2026 general election? | Program ops | safe_during_phase_1 | Content can stay interest-collection only |
 | OQ-S-012 | Whether public county pages launch with zero-state placeholders or only active counties? | County UX | safe_during_phase_1; decide_before_content_freeze | Affects Phase 3E/9 |
-| OQ-S-013 | GitHub repository creation/connection? | Infra | safe_during_phase_1 | Does **not** block docs or 1A; blocks push |
+| OQ-S-013 | GitHub repository creation/connection? | Infra | resolved | Connected: https://github.com/Grappe501/citizens.git; main pushed |
 | OQ-S-014 | Netlify site connection? | Infra | safe_during_phase_1 | After GitHub; not needed for Phase 1 research |
 
 **Steve action required now:** none for Phase 0 documentation or Phase 1A start. Optional: connect GitHub when convenient so Burt can push.

@@ -1,7 +1,7 @@
 {
   "documentationGate": "CLOSED",
   "implementationAuthorized": false,
-  "updatedAt": "2026-07-27T17:30:00-05:00",
+  "updatedAt": "2026-07-27T17:35:00-05:00",
   "risks": [
     {
       "id": "RISK-001",
@@ -151,9 +151,9 @@
       "id": "RISK-013",
       "category": "Infrastructure",
       "description": "Missing GitHub remote delays push and deploy chain",
-      "likelihood": "High (current)",
+      "likelihood": "Low",
       "impact": "Medium",
-      "mitigation": "Steve connects remote; Burt pushes backlog; docs continue",
+      "mitigation": "Remote connected https://github.com/Grappe501/citizens.git; Netlify still open",
       "owner": "Steve",
       "trigger": "Any need to prove remote deploy",
       "status": "mitigating",

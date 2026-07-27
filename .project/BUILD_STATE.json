@@ -9,16 +9,19 @@
     "branch": "main",
     "baselineCommit": "f04d580ef49e528ecab986810832837f551b588a",
     "completionCommit": "bc6019d686d6beae0a46d1fb17001fbd11441b8c",
-    "workingTree": "clean_after_phase_1b"
+    "workingTree": "clean",
+    "latestCommit": "34e1d06ea26fb7378b1531a76cf3faea4d69885c"
   },
   "remoteState": {
-    "githubRemote": "pending Steve account-level setup",
-    "connected": false
+    "githubRemote": "https://github.com/Grappe501/citizens.git",
+    "connected": true,
+    "trackingBranch": "origin/main",
+    "lastPushCommit": "34e1d06ea26fb7378b1531a76cf3faea4d69885c"
   },
   "deploymentState": {
-    "netlify": "not applicable in Phase 1B",
+    "netlify": "not connected — awaiting Steve site link after GitHub",
     "connected": false
   },
   "nextSlice": "CITIZENS-PHASE-1C-HAWAII-LEGISLATIVE-CASE-STUDY-1.0",
-  "updatedAt": "2026-07-27T17:20:00-05:00"
+  "updatedAt": "2026-07-27T17:35:00-05:00"
 }

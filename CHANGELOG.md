@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## Ops — GitHub remote connected
+
+**Date:** 2026-07-27
+
+### Changed
+
+- Added `origin` remote: https://github.com/Grappe501/citizens.git
+- Pushed local `main` (Phase −1 through Phase 1B) to `origin/main`
+- Updated status/handoff/dependency/risk language to reflect connected remote
+
+### Still pending
+
+- Netlify site connection (Steve)
+- Documentation gate remains CLOSED
+- Implementation remains NOT AUTHORIZED
+
 ## Phase 1B — Arkansas Constitutional and Statutory Research
 
 **Slice:** `CITIZENS-PHASE-1B-ARKANSAS-CONSTITUTIONAL-AND-STATUTORY-RESEARCH-1.0`
