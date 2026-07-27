@@ -8,7 +8,7 @@
     "initialized": true,
     "branch": "main",
     "targetDefaultBranch": "main",
-    "workingTree": "committing"
+    "workingTree": "clean"
   },
   "remoteState": {
     "githubRemote": "pending Steve account-level setup",

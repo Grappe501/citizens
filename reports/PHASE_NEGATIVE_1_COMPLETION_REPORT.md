@@ -25,7 +25,7 @@ Governance and H-drive control for Citizens (Citizens United Arkansas Initiative
 - Machine-readable `.project` JSON present; gate closed; implementation not authorized.
 - H-drive compliance PASS (project-controlled scope).
 - Governance validation PASS.
-- Git history preserved; new Phase -1 completion commit applied on `main` (see Git section below after commit).
+- Git history preserved; Phase -1 completion commit on `main`: `98e276b4a8e15b9e5db260852e395427aa8919b8`.
 
 ## Directories created / ensured
 
